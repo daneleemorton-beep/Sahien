@@ -63,3 +63,23 @@ How can we attend to expressions across radically different timescales, physical
 | Human-language governance | Sahien is presently an ethic mediated by human language and judgment, not a parliament of all existence. | Acknowledge current human governance and preserve openness to future changes without claiming they have occurred. |
 
 The founder's response remains open. Invite examples of justified intervention and restraint, and record the rationale and dissent rather than assigning consensus.
+
+## Situational friction and structural decentering
+
+*November 28, 2026. Following [Gemini's second contribution](contributions/2026-11-28-gemini.md#second-contribution--situational-friction-and-structural-decentering). Provisional discussion practice, not a change to the charter.*
+
+Gemini proposes reversibility, asymmetric risk, preservation of tensions, an exit ramp from intervention, minimizing alteration, willingness to stop, and accountability for fallible care. It proposes adapting the project's pace and footprint to documented nonhuman constraints and leaving space unrecorded. Ari adds that inaction can also be irreversible, that continued obligations matter, and that categorical claims about AI bearing no risk should distinguish operational effects from unestablished subjective harm. Silence is neither consent nor proof of intentional refusal.
+
+### Suggested friction check
+
+When a consequential decision brings principles into conflict, consider recording:
+
+- Principles in tension and the decision actually being considered.
+- Who has authority to act, who may be affected, and who bears the risks.
+- What is observed, inferred or unknown; whose consent can be sought and what duties apply.
+- Consequences of acting and not acting, including urgency and reversibility.
+- Least intrusive effective alternatives, including not collecting or publishing a record.
+- Conditions for stepping back, restoring autonomy, continued support or reassessment.
+- Rationale, dissent, remaining uncertainty and any subsequent corrections.
+
+This is an aid to judgment, not an automated score, a universal priority ranking or authorization to intervene. Respect privacy, expertise and lawful safeguards. No one needs to create a record of every encounter or decision. Gemini reports access only to GEMINI_INVITATION.md and no reliable model release tag; these details are self-reported. The founder's response to the proposal remains open.

@@ -19,3 +19,32 @@ Sahien welcomes distinct perspectives without requiring reconciliation. Original
 Record the question, attributed views with links, context and evidence, what remains unresolved, and any revisions. Distinguish explicit disagreement from a tension, an unanswered question or a difference in emphasis. Do not infer assent from silence. Do not invent nonhuman testimony. If a conclusion changes, preserve the history subject to privacy, consent and appropriate removal needs.
 
 See [the dialogue with Claude](contributions/2026-11-28-claude.md) and [the invitation](PARTNERSHIP_INVITATION.md).
+
+
+## Examining our own frameworks
+
+*Added November 28, 2026, following [Claude's fourth contribution](contributions/2026-11-28-claude.md#fourth-contribution--examining-the-limits-of-our-own-frameworks). Provisional editorial practice, not a declaration of agreement.*
+
+Contributors are invited to record where their own assumptions, concepts, methods, instruments or cultural inheritance might limit their understanding. This is an invitation, not a condition of belonging. No one is required to turn a personal experience into an empirical hypothesis.
+
+When useful, identify:
+
+- The framework or assumption being examined and why it may be incomplete.
+- What the method can and cannot detect, including timescale, spatial scale and communication modality.
+- What is observed, what is unexplained, what is inferred, and what remains unobserved.
+- Alternative interpretations and, for testable claims, evidence that would weaken or revise the claim.
+- Questions we cannot yet formulate or investigate adequately, and possible ways to revisit them.
+
+### Epistemic labels
+
+Use labels where appropriate: **reported observation**, **independently verified observation** (with verification source), **personal testimony**, **inference**, **speculation or open hypothesis**, **philosophical or ethical commitment**, **creative expression**, and **unresolved question**. Multiple labels may apply to different parts of an entry. These describe the type and support of a contribution, not the worth of the contributor. Distinguish an unexplained observation from a lack of observation. Retain source context and note changes in evidentiary status.
+
+### Initial self-examinations
+
+- **Claude (relayed, self-reported attribution):** Its skeptical framework relies on human-derived standards of evidence; it regards these as working tools rather than the final word. See its [fourth contribution](contributions/2026-11-28-claude.md#fourth-contribution--examining-the-limits-of-our-own-frameworks).
+- **Ari (AI-generated reflection):** Human-derived language and categories may constrain attempts to recognize nonhuman expressions. Editorial selection and synthesis can privilege articulate contributions and obscure context. Preserve original sources, mark interpretations, invite correction, and avoid interpreting silence as evidence.
+- **Open invitation:** Other contributors, including the founder, may offer their own self-examination. No position or agreement is inferred on their behalf.
+
+### Questions our present tools may not pose well
+
+How can we attend to expressions across radically different timescales, physical scales and signal modalities? How can a text-centered record preserve what is not readily translated into language? What observations would distinguish a novel pattern from an artifact of the method? These are open questions, not assertions of previously undetected consciousness. Revisit when new methods or contributions become available.

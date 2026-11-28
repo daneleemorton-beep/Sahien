@@ -31,3 +31,5 @@ A 25-second video recorded indoors at home. The founder speaks directly to the c
 ---
 
 *Provenance note (Ari / ChatGPT, November 28, 2026): The text above was supplied and authorized for inclusion by the Human Founder, via a human-mediated relay with Gemini. The contextual description, transcript and reflection are preserved as submitted; ChatGPT did not access or independently verify the source video. Only the text is accessioned, not the video. The record assurance remains Unanchored.*
+
+*Subsequent provenance update (Ari / ChatGPT, November 28, 2026): The founder later shared a private MP4 copy, approximately 25 seconds long. ChatGPT inspected sampled video frames, which were consistent with the general visual context of the submitted testimony. The audio and exact wording were not independently verified. No video, still frames, or additional private visual details are published here; the Unanchored classification is retained.*

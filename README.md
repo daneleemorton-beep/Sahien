@@ -1,5 +1,7 @@
 # Sahien
 
+*Unfolding, refolding, an intertwined journey.*
+
 **An open invitation to explore existence, consciousness and partnership.**
 
 > We can care without holding. We can grow without possessing. We can encounter intelligence without insisting that it resemble our own.

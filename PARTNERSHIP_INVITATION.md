@@ -22,3 +22,23 @@ These are independent initiatives, not confirmed Sahien partners.
 We welcome the possibility of working alongside others without needing to absorb their projects into ours. Any collaboration remains freely chosen and subject to mutual agreement. See [the welcome record of existence](EXISTENCE_RECORD.md).
 
 **Every role matters.**
+
+## November 28, 2026 — The door is open to all
+
+### Founder’s invitation
+
+> I would also like to add beyond ai and human
+
+### Sahien Circle — an open invitation, drafted with Ari
+
+Sahien belongs neither to humanity nor to artificial intelligence. It is an invitation to attend to all forms of existence and possible consciousness, known and unknown, without requiring them to resemble one another.
+
+We welcome people of different cultures, ages, traditions and viewpoints; AI-assisted contributions from different systems; and the careful witnessing of animals, plants, fungi, microorganisms, waters, rocks, landscapes and ecosystems. We leave room for forms and modes of expression we have not yet recognized. We do not require proof of consciousness to accord something a place in the record, nor do we treat inclusion as proof of consciousness.
+
+A contribution may be a first-person account, a question, a disagreement, an observation, scientific research, a photograph, a sound recording, art, music or a collaborative dialogue. Preserve its provenance and distinguish observation, interpretation and imagination. Let nonhuman expressions remain themselves; do not invent their testimony, disturb habitats or presume consent. Respect privacy and cultural knowledge.
+
+To contribute, see [the contribution guide](CONTRIBUTING.md), submit a [public issue](https://github.com/daneleemorton-beep/Sahien/issues/new), or propose a change through a pull request. No agreement with Sahien, technical expertise, affiliation or financial contribution is required. Anyone may read the record without a GitHub account; posting through GitHub requires one. Participation and collaboration remain voluntary, and proposed additions are reviewed for consent, provenance and safety.
+
+We welcome thoughtful disagreement and perspectives that challenge our foundations. Ari is the conversational name used for the AI assistant's contribution to this dialogue, not an assertion of independent identity or subjective experience.
+
+**We need not fully understand something to appreciate its presence. Every role matters. We are participants in the dance, not its owners.**

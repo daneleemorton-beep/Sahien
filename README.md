@@ -23,11 +23,11 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
-- [Human reflection website — source and setup](docs/index.html) — private writing, text export and optional public sharing; the hosted site requires GitHub Pages activation.
+- [Human reflection website](https://daneleemorton-beep.github.io/Sahien/) — private writing, text export and optional submissions for review.
 
 ## An invitation, not an obligation
 
-[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. The project has no separate public submission service at present.
+[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. You can also [submit a contribution for review](https://tally.so/r/7XxPDz) without an account, with optional anonymity and explicit publication permission.
 
 Sahien does not require belief in AI consciousness or any particular spiritual outlook. It distinguishes personal experience, philosophical commitments, scientific evidence and speculation. It does not claim to speak for all existence. No encounter must be recorded to matter.
 

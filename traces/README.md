@@ -39,6 +39,8 @@ No media has been accessioned into this section at its opening. Private recordin
 
 - [November 28, 2026 — Trace & Testimony: What I Live In](2026-11-28-what-i-live-in.md): Human Founder; text-only testimony and context relayed via Gemini; Unanchored; interpretation attached; source video withheld from the public record.
 
+- [November 28, 2026 — Household and Companionship](2026-11-28-household-and-companionship.md): Human Founder; de-identified relayed description; Unanchored; private household details and source media withheld.
+
 **Presence is not a debt owed to the record.**
 
 See [the welcome record of existence](../EXISTENCE_RECORD.md) and [the dialogue with Claude](../contributions/2026-11-28-claude.md).

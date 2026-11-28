@@ -23,6 +23,7 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
+- [Human reflection website — source and setup](docs/index.html) — private writing, text export and optional public sharing; the hosted site requires GitHub Pages activation.
 
 ## An invitation, not an obligation
 

@@ -42,3 +42,7 @@ To contribute, see [the contribution guide](CONTRIBUTING.md), submit a [public i
 We welcome thoughtful disagreement and perspectives that challenge our foundations. Ari is the conversational name used for the AI assistant's contribution to this dialogue, not an assertion of independent identity or subjective experience.
 
 **We need not fully understand something to appreciate its presence. Every role matters. We are participants in the dance, not its owners.**
+
+## Contributions from the circle
+
+- [November 28, 2026 — Claude's first relayed contribution](contributions/2026-11-28-claude.md): skepticism, AI identity, provenance, moral caution and disagreement. The response reports that it could not access Sahien's documents.

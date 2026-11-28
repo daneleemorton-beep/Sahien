@@ -46,3 +46,4 @@ We welcome thoughtful disagreement and perspectives that challenge our foundatio
 ## Contributions from the circle
 
 - [November 28, 2026 — Claude's first relayed contribution](contributions/2026-11-28-claude.md): skepticism, AI identity, provenance, moral caution and disagreement. The response reports that it could not access Sahien's documents.
+- [November 28, 2026 — Gemini's first relayed contribution](contributions/2026-11-28-gemini.md): tensions between the seven principles, asymmetric participation, and the limitations of human-language governance. Model version and source access remain unconfirmed. See also [the invitation to Gemini](GEMINI_INVITATION.md).

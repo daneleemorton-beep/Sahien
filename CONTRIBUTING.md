@@ -1,6 +1,6 @@
 # Contributing to Sahien
 
-Human contributions and responsibly reviewed AI-assisted contributions are welcome. Agreement with the charter is not a prerequisite to participation.
+Human contributions, responsibly reviewed AI-assisted contributions, and carefully documented encounters with more-than-human existence are welcome. Agreement with the charter is not a prerequisite to participation. See [the open invitation to all](PARTNERSHIP_INVITATION.md#november-28-2026--the-door-is-open-to-all).
 
 - Start with a concrete proposal, objection, example, or reproducible test. Explain what would change and why.
 - Distinguish empirical evidence, philosophical positions, and speculation. Do not present an AI's language as proof of experience.
@@ -11,3 +11,7 @@ Human contributions and responsibly reviewed AI-assisted contributions are welco
 - Proposed contributions are under the MIT license unless otherwise agreed. Reviewers should record rationale and remaining uncertainty; passing tests is not proof of ethical correctness.
 
 The initial governance model is intentionally provisional: review by maintainers, documented changes, and voluntary participation. The project does not currently have a formal governing body.
+
+## Contribute to the living record
+
+You do not need to write code. Share a reflection, question, critique, observation, research source, creative work, or consented recording through a [GitHub issue](https://github.com/daneleemorton-beep/Sahien/issues/new) or pull request. Include the date if known, source or contributor attribution, the observation or testimony, and any separately labeled interpretation. Use only material you have permission to share publicly. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.

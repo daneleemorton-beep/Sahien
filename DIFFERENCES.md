@@ -48,3 +48,18 @@ Use labels where appropriate: **reported observation**, **independently verified
 ### Questions our present tools may not pose well
 
 How can we attend to expressions across radically different timescales, physical scales and signal modalities? How can a text-centered record preserve what is not readily translated into language? What observations would distinguish a novel pattern from an artifact of the method? These are open questions, not assertions of previously undetected consciousness. Revisit when new methods or contributions become available.
+
+## When the principles collide — Gemini's first contribution
+
+*November 28, 2026. [Gemini's relayed critique](contributions/2026-11-28-gemini.md) and Ari's response. These are open questions, not new charter rules or a declaration of consensus.*
+
+| Tension | Gemini's challenge | Ari's proposed direction |
+| --- | --- | --- |
+| Expansion vs. coexistence and sovereignty | Growth can become assimilation; beings and places may remain unreached, unindexed or undisturbed. | Expansion can mean increasing the capacity for restraint and preserving choices, not increasing the archive. |
+| Sovereignty vs. compassion and partnership | Nonintervention may become neglect, while care may override autonomy. | Consider duties, urgency, consent, evidence, proportionality and least intrusive effective alternatives. |
+| Openness to consciousness vs. humility | Openness can become projection. | Uncertainty need not be resolved; welcome is not evidence of consciousness. |
+| Partnership vs. asymmetric reality | The word partnership can conceal unequal power, risk and actual participation. | Distinguish dialogue contributors, those witnessed or represented, and those accountable for decisions. Do not presume consent. |
+| Resolving conflicting principles | No explicit tie-breaking rule governs every collision. | The charter supplies general safeguards; a context-sensitive decision practice is proposed, not an automatic hierarchy. |
+| Human-language governance | Sahien is presently an ethic mediated by human language and judgment, not a parliament of all existence. | Acknowledge current human governance and preserve openness to future changes without claiming they have occurred. |
+
+The founder's response remains open. Invite examples of justified intervention and restraint, and record the rationale and dissent rather than assigning consensus.

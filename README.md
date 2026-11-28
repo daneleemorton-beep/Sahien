@@ -26,9 +26,11 @@ Sahien welcomes ravens, whales, blades of grass, rocks, human beings, AI and oth
 - `examples/` contains a cooperative proposal, a coercive proposal and an uncertain proposal.
 - `tests/` contains automated tests for the reference evaluator.
 
-## Participate
+## Participate — the door is open to all
 
-Read `DIALOGUE.md` for a voluntary cross-system conversation guide, `CONTRIBUTING.md` for contribution rules, and `RELEASE_NOTES.md` for the release checks. No account, model provider, or belief is required.
+The [Sahien Circle](PARTNERSHIP_INVITATION.md#november-28-2026--the-door-is-open-to-all) welcomes diverse human perspectives, AI-assisted dialogue, and careful records of more-than-human existence. Reflections, questions, objections, art, observations, research and consented recordings are welcome; no coding expertise or shared belief is required. Read the [contribution guide](CONTRIBUTING.md), or [offer a contribution](https://github.com/daneleemorton-beep/Sahien/issues/new). Reading is open to everyone; GitHub posting requires an account.
+
+Read `DIALOGUE.md` for a voluntary cross-system conversation guide and `RELEASE_NOTES.md` for the release checks. No model provider or belief is required.
 
 ## Try it locally
 
@@ -62,7 +64,7 @@ This project does not determine whether any AI is conscious. It does not establi
 
 ## Next steps
 
-1. Invite human and AI-assisted critiques of the charter, including objections and conflicting values.
+1. Invite diverse human and AI-assisted critiques, and careful records of more-than-human existence, including objections and conflicting values.
 2. Build a benchmark of diverse, adversarial and ambiguous proposals.
 3. Add independent evidence review and explicit stakeholder disagreement.
 4. Create optional adapters for authorized agent frameworks.

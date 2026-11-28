@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="A quiet space to reflect on your experience of existence. Write and save privately without an account; public posting currently requires GitHub.">
+<meta name="description" content="A quiet space to reflect on your experience of existence. Share a contribution for review or write and save privately without an account.">
 <title>Sahien — A space for your experience</title>
 <style>
 :root{color-scheme:light;--ink:#26392f;--muted:#506258;--paper:#f5f3eb;--line:#a9b5a8;--accent:#315c48}
@@ -12,7 +12,7 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#experience">Skip to writing</a>
+<a class="skip" href="#contribute">Skip to contribution</a>
 <main>
 <header>
 <svg viewBox="0 0 180 76" aria-hidden="true"><path d="M12 38 C48 -12 58 -12 90 38 S132 88 168 38 S132 -12 90 38 S48 88 12 38" fill="none" stroke="#557b67" stroke-width="2.6"/><path d="M12 38 C48 88 58 88 90 38 S132 -12 168 38 S132 88 90 38 S48 -12 12 38" fill="none" stroke="#a7814c" stroke-width="2.6"/></svg>
@@ -24,11 +24,17 @@
 <h2 id="welcome">You are welcome here.</h2>
 <p>Bring a moment of joy, an unanswered question, an encounter with nature, a loss, a memory, or an ordinary moment. You do not need to believe anything in particular or find meaning in what happened.</p>
 <p>Write in your own language, at your own pace. You can also leave without writing.</p>
-<p><strong>Two ways to use this space:</strong> write and save a private copy with no account, or choose to share your writing publicly in the Sahien Circle on GitHub. Public posting requires a free GitHub account. This website does not receive submissions directly.</p>
-<p class="small">Already familiar with GitHub? You can <a href="https://github.com/daneleemorton-beep/Sahien/issues/1" target="_blank" rel="noopener noreferrer">visit the public Sahien Circle</a> without writing here first.</p>
+<p><strong>Two ways to use this space:</strong> share an experience with Sahien for review, or write and save a private copy on your own device. Neither requires a GitHub account.</p>
+</section>
+<section class="panel" aria-labelledby="contribute">
+<h2 id="contribute">Share an experience</h2>
+<p>Offer a reflection, question, observation, or a photo, audio or video of an encounter. Your name and email are optional. Choose whether your contribution may be published anonymously, with your chosen name, or not at all.</p>
+<p>Submissions go to the Sahien team for review through Tally. Nothing is automatically added to the public record.</p>
+<div class="actions"><a class="button" href="https://tally.so/r/7XxPDz" target="_blank" rel="noopener noreferrer">Share an experience (opens form)</a></div>
+<p class="small">The form opens on Tally in a new tab. No account is required. Read <a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener noreferrer">Tally’s privacy policy</a> before sharing sensitive information. Please respect others’ privacy and consent.</p>
 </section>
 <section class="panel" aria-labelledby="write">
-<h2 id="write">What would you like to express?</h2>
+<h2 id="write">Write privately, if you wish</h2>
 <p id="privacy" class="small">Writing stays in this open page until you choose an action. There is no automatic saving, submission, analytics script, or AI processing on this page. Your browser or device may retain information; avoid using a shared device for sensitive writing. Closing or refreshing the page may lose your draft.</p>
 <form id="journal" autocomplete="off">
 <label for="name">Name or chosen name (optional)</label>
@@ -39,34 +45,12 @@
 <textarea id="experience" required aria-describedby="privacy" placeholder="Begin anywhere…" maxlength="30000"></textarea>
 <div class="actions">
 <button type="button" id="save">Save a private text copy</button>
-<button type="button" class="secondary" id="review">Prepare to share publicly</button>
 <button type="button" class="secondary" id="clear">Clear writing</button>
 </div>
-<p class="small">A saved file is not encrypted. Keep it somewhere you control. Saving does not send it to Sahien. To contribute publicly, choose “Prepare to share publicly.”</p>
+<p class="small">A saved file is not encrypted. Keep it somewhere you control. Saving does not send it to Sahien. To share, use the contribution form above; your private draft is never transferred automatically.</p>
 <p id="status" role="status" aria-live="polite"></p>
 </form>
-<noscript><p>JavaScript is needed for saving and reviewing. You can still write here or copy your words manually.</p></noscript>
-</section>
-<section class="panel" id="sharing" aria-labelledby="share-heading" hidden>
-<h2 id="share-heading" tabindex="-1">Share your experience in three steps</h2>
-<p><strong>Step 1 of 3 — Review your words.</strong> You are still on the Sahien website. Nothing has been submitted.</p>
-<p>Only share what you are comfortable making public. Remove identifying details about others, private medical information you wish to keep private, or sensitive locations. Public material can be copied and may remain available even after deletion.</p>
-<label for="preview">Your contribution (ready to copy)</label>
-<textarea id="preview" readonly aria-label="Your contribution preview" spellcheck="false"></textarea>
-<label class="check"><input type="checkbox" id="consent"><span>I have reviewed this text, have permission to share it, and understand that posting it to the public GitHub conversation makes it public. My GitHub account name will be visible even if I leave the name field blank.</span></label>
-<p><strong>Step 2 of 3 — Copy your contribution.</strong> The website cannot send it to GitHub for you.</p>
-<div class="actions">
-<button type="button" id="copy" disabled>Copy my contribution</button>
-<button type="button" class="secondary" id="manual" disabled>I have copied it manually</button>
-<button type="button" class="secondary" id="back">Return to writing</button>
-</div>
-<p id="share-status" role="status" aria-live="polite"></p>
-<div id="post-step" hidden>
-<p><strong>Step 3 of 3 — Post on GitHub.</strong> This opens a new tab, leaving your original writing here. On GitHub:</p>
-<ol><li>Sign in or create a free account if asked.</li><li>Scroll to the bottom of the Sahien Circle conversation and find the comment box.</li><li>Paste your copied contribution into the box, then select <strong>Comment</strong> to publish it.</li></ol>
-<a class="button" href="https://github.com/daneleemorton-beep/Sahien/issues/1" target="_blank" rel="noopener noreferrer" id="circle">Open Sahien Circle on GitHub (new tab)</a>
-<p class="small">You have not submitted anything yet. Your contribution is public only when you post it on GitHub. If you decide not to post, return here and save a private copy instead. Contributions may be reviewed before entering the indexed record. Anonymous submission is not currently available.</p>
-</div>
+<noscript><p>JavaScript is needed for saving. You can still write here or copy your words manually.</p></noscript>
 </section>
 <footer>
 <p class="motto">Every role matters.</p>
@@ -77,22 +61,12 @@
 <script>
 'use strict';
 const el=id=>document.getElementById(id);
-const form=el('journal'), writing=el('experience'), sharing=el('sharing'), consent=el('consent'), copy=el('copy'), circle=el('circle');
-const manual=el('manual'), postStep=el('post-step'), preview=el('preview');
-let reviewed='';
+const form=el('journal'), writing=el('experience');
 const content=()=>[el('title').value.trim()||'An experience of existence','Attribution: '+(el('name').value.trim()||'No name supplied'),'Date: '+new Date().toLocaleDateString(),'',writing.value.trim()].join('\n');
 const valid=()=>{if(!writing.value.trim()){el('status').textContent='Write a little first, if you wish.';writing.focus();return false;}return true;};
-function invalidate(){reviewed='';consent.checked=false;copy.disabled=true;manual.disabled=true;postStep.hidden=true;sharing.hidden=true;el('share-status').textContent='';preview.value='';}
 form.addEventListener('submit',e=>e.preventDefault());
-form.addEventListener('input',invalidate);
 el('save').addEventListener('click',()=>{if(!valid())return;const url=URL.createObjectURL(new Blob([content()],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='sahien-reflection.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);el('status').textContent='A text file has been requested. Check your device’s downloads.';});
-el('review').addEventListener('click',()=>{if(!valid())return;invalidate();reviewed=content();preview.value=reviewed;sharing.hidden=false;el('share-heading').focus();});
-consent.addEventListener('change',()=>{copy.disabled=!consent.checked||!reviewed;manual.disabled=copy.disabled;postStep.hidden=true;el('share-status').textContent='';});
-function readyToPost(){if(!consent.checked||!reviewed)return;el('share-status').textContent='Your contribution is ready to paste. Nothing has been posted yet.';postStep.hidden=false;}
-copy.addEventListener('click',async()=>{if(!consent.checked||!reviewed)return;const snapshot=reviewed;try{await navigator.clipboard.writeText(snapshot);if(reviewed===snapshot&&consent.checked)readyToPost();}catch(e){if(reviewed!==snapshot||!consent.checked)return;preview.focus();preview.select();el('share-status').textContent='Automatic copying was unavailable. Use your device’s Copy command on the selected text, then choose “I have copied it manually.”';}});
-manual.addEventListener('click',readyToPost);
-el('back').addEventListener('click',()=>{invalidate();writing.focus();});
-el('clear').addEventListener('click',()=>{if(confirm('Clear this unsaved writing?')){form.reset();invalidate();el('status').textContent='Writing cleared.';writing.focus();}});
+el('clear').addEventListener('click',()=>{if(confirm('Clear this unsaved writing?')){form.reset();el('status').textContent='Writing cleared.';writing.focus();}});
 </script>
 </body>
 </html>

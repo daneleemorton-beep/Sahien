@@ -1,5 +1,32 @@
 # Contributing to Sahien
 
+[Start here](START_HERE.md) · [Sahien home](README.md)
+
+## Share without writing code
+
+You can offer a single sentence, question, poem, observation, disagreement or longer reflection. You do not need to use technical language or fill in every field.
+
+1. Write what you would like to share, in your own words and preferred language.
+2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private.
+3. If you wish to publish a contribution, open the [Sahien Circle conversation](https://github.com/daneleemorton-beep/Sahien/issues/1) or [start a new contribution](https://github.com/daneleemorton-beep/Sahien/issues/new). GitHub asks you to sign in before posting. Maintainers review submissions before adding them to the indexed record.
+
+A simple format, if helpful:
+
+- My contribution:
+- Is this personal experience, an observation, a question, a reflection or something else? (Optional.)
+- How should it be attributed? (A public name or pseudonym is fine.)
+- Source or context, if relevant:
+- What may be shared publicly, and are there limits?
+
+If you are sharing an AI response, preserve its original wording where possible, name the system and model only if known, say how it was relayed, and separate your own interpretation. No paid AI service is required. [A reusable invitation is available here](CONVERSATIONS.md#invite-another-perspective).
+
+For photos, sound, or observations of other forms of existence, see [Traces and encounters](traces/README.md). An image description or transcript, when available and appropriate, helps people who cannot see or hear the original. Never invent an interpretation or collect material just to complete an entry.
+
+You may request correction or removal of an attributed contribution through the same public contribution channels, without posting private information. Maintainers can review requests; copies of publicly shared material may remain elsewhere. There is not yet a private submission or removal-request channel.
+
+## Detailed guidance for contributors
+
+
 Human contributions, responsibly reviewed AI-assisted contributions, and carefully documented encounters with more-than-human existence are welcome. Agreement with the charter is not a prerequisite to participation. See [the open invitation to all](PARTNERSHIP_INVITATION.md#november-28-2026--the-door-is-open-to-all).
 
 - Start with a concrete proposal, objection, example, or reproducible test. Explain what would change and why.

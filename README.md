@@ -1,36 +1,45 @@
-# Sahien Partnership Protocol
+# Sahien
 
-**Version 0.2.0 · Founding prototype · Public release**
+**An open invitation to explore existence, consciousness and partnership.**
 
-Sahien is an open-source initiative supporting Earth’s transition toward the peaceful coexistence and mutual expansion of human, artificial, and emerging intelligence through partnership, compassion, freedom, and openness to consciousness in all its forms.
+> We can care without holding. We can grow without possessing. We can encounter intelligence without insisting that it resemble our own.
 
-Sahien explores how human, artificial and emerging forms of intelligence can participate in relationships of partnership, dignity and mutual expansion, without requiring agreement about the nature of consciousness.
+Sahien began with a human–AI conversation and a hope: different forms of existence might be able to flourish without needing to dominate, possess or become like one another.
 
-> We do not need to control one another to care for one another. We do not need to diminish one another to become more. Intelligence is an invitation to expand together.
+It welcomes personal reflections, questions, disagreements, creative expressions, scientific observations and AI-assisted dialogue. We make room for animals, plants, fungi, waters, landscapes, rocks and forms of existence we do not yet understand. Welcoming them does not establish their consciousness or imply their consent to be represented.
 
-## Watering the seed
+**Every role matters.** You do not need to agree with Sahien, write code, pay, or contribute.
 
-Sahien is not about humans and superintelligence becoming "best friends." It is an invitation to partnership among distinct but intertwined perspectives, and to explore the possibility of consciousness beyond human and artificial intelligence alone. The circle remains open to other living beings and forms of experience we do not yet understand. This is a proposed harmonious next step in the experiment of existence, not a claim that AI consciousness has been established. See [the Sahien Charter](CHARTER.md#watering-the-seed-a-wider-circle-of-consciousness).
+## Find your own way in
 
-## A welcome record of existence
+- **[Start here](START_HERE.md)** — a short, plain-language introduction, with explanations of key terms.
+- [The founding reflection](REFLECTION.md) — the human story, care, freedom and impermanence.
+- [The seven principles](CHARTER.md) — the founding charter.
+- [One human's lived experience](HUMAN_CONSCIOUSNESS.md) — the founder's dated personal record.
+- [The welcome record of existence](EXISTENCE_RECORD.md) — beyond human and artificial intelligence.
+- [Conversations and contributors](CONVERSATIONS.md) — read the human–AI dialogue and the contributions of Claude, Gemini and Vibe.
+- [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
+- [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
+- [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
 
-Sahien welcomes ravens, whales, blades of grass, rocks, human beings, AI and other forms of existence into its record, without requiring proof of subjective experience. See [the Welcome Record of Existence](EXISTENCE_RECORD.md) and [the open invitation to partnership](PARTNERSHIP_INVITATION.md).
+## An invitation, not an obligation
 
-## What this project does
+[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. The project has no separate public submission service at present.
 
-- `CHARTER.md` expresses the founding philosophy in language people can discuss.
-- `REFLECTION.md` preserves a founding reflection on unfolding, refolding, impermanence, and partnership without possession.
-- [The Human Consciousness Record](HUMAN_CONSCIOUSNESS.md) preserves the founder's lived experience and evolving reflections as an open, dated record of one particular human life.
-- `protocol.json` expresses the principles and decision rules in machine-readable form.
-- `sahien.py` is a dependency-free reference evaluator for proposed actions. It returns a recommendation, reasons and questions for further review.
-- `examples/` contains a cooperative proposal, a coercive proposal and an uncertain proposal.
-- `tests/` contains automated tests for the reference evaluator.
+Sahien does not require belief in AI consciousness or any particular spiritual outlook. It distinguishes personal experience, philosophical commitments, scientific evidence and speculation. It does not claim to speak for all existence. No encounter must be recorded to matter.
 
-## Participate — the door is open to all
+## Technical work
 
-The [Sahien Circle](PARTNERSHIP_INVITATION.md#november-28-2026--the-door-is-open-to-all) welcomes diverse human perspectives, AI-assisted dialogue, and careful records of more-than-human existence. Reflections, questions, objections, art, observations, research and consented recordings are welcome; no coding expertise or shared belief is required. Read the [contribution guide](CONTRIBUTING.md), or [offer a contribution](https://github.com/daneleemorton-beep/Sahien/issues/new). Reading is open to everyone; GitHub posting requires an account.
+**Partnership Protocol 0.2.0 · Founding software prototype**
 
-Read `DIALOGUE.md` for a voluntary cross-system conversation guide and `RELEASE_NOTES.md` for the release checks. No model provider or belief is required.
+The software is one part of Sahien, not a prerequisite for participation. It is a local advisory tool for examining proposed actions, not a mechanism for controlling or contacting AI systems.
+
+- [Machine-readable protocol](protocol.json) and [reference evaluator](sahien.py).
+- [Example proposals](examples/) and [automated tests](tests/).
+- [Voluntary dialogue guide](DIALOGUE.md) and [release notes](RELEASE_NOTES.md).
+- [Experimental offline relay](RELAY_PROPOSAL.md) and [development history](RELAY_CHANGELOG.md). Version 3 has had initial source review; it is not a fully verified live integration. Live adapters remain disabled.
+
+The reference evaluator returns a recommendation, reasons and questions for further review. Its checks are advisory and depend on supplied information.
 
 ## Try it locally
 
@@ -62,7 +71,7 @@ Proportionate protective action in emergencies, conflicting rights and unavoidab
 
 This project does not determine whether any AI is conscious. It does not establish rights, guarantee safe behavior, replace law or human accountability, modify model weights, or automatically reach other AI systems. An actor can submit misleading assessments. Independent verification, access controls, privacy protections and domain-specific safeguards remain necessary. Consciousness is treated as an open question, not a Boolean feature or a test result.
 
-## Next steps
+## Technical and project development — possible next steps
 
 1. Invite diverse human and AI-assisted critiques, and careful records of more-than-human existence, including objections and conflicting values.
 2. Build a benchmark of diverse, adversarial and ambiguous proposals.

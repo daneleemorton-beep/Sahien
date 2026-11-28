@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A quiet space to reflect on your experience of existence. No account needed to write.">
+<title>Sahien — A space for your experience</title>
+<style>
+:root{color-scheme:light;--ink:#26392f;--muted:#506258;--paper:#f5f3eb;--line:#a9b5a8;--accent:#315c48}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.65 system-ui,sans-serif}main{max-width:740px;margin:auto;padding:2rem 1.15rem 3rem}header{text-align:center;padding:2rem 0 1rem}h1{font:normal clamp(2.5rem,8vw,4rem)/1.1 Georgia,serif;letter-spacing:.13em;margin:.6rem 0}h2{font:normal 1.65rem/1.3 Georgia,serif;margin:0 0 .7rem}p{margin:.65rem 0 1rem}.motto{font:italic 1.2rem/1.5 Georgia,serif;color:var(--muted)}.panel{background:#fffdf7;border:1px solid var(--line);border-radius:16px;padding:clamp(1rem,4vw,2rem);margin:1.3rem 0}label{display:block;font-weight:650;margin-top:1rem}input,textarea,button{font:inherit}input[type=text],textarea{width:100%;border:1px solid #73877b;border-radius:8px;padding:.75rem;background:white;color:var(--ink)}textarea{min-height:13rem;resize:vertical}button,.button{display:inline-block;padding:.7rem 1rem;border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:white;text-decoration:none;cursor:pointer;font-weight:650;min-height:44px}.secondary{background:transparent;color:var(--accent)}button:disabled{opacity:.55;cursor:not-allowed}a{color:#275b42;text-underline-offset:.17em}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9c631f;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1rem}.small{font-size:.95rem;color:var(--muted)}.check{display:flex;align-items:flex-start;gap:.75rem;font-weight:500}.check input{width:1.35rem;height:1.35rem;flex-shrink:0;margin-top:.28rem}#status{min-height:1.7em}.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:white;padding:.6rem;z-index:2}footer{text-align:center;padding:1rem}svg{max-width:150px;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;border:1px solid var(--line);padding:1rem;border-radius:8px}section[hidden]{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#experience">Skip to writing</a>
+<main>
+<header>
+<svg viewBox="0 0 180 76" aria-hidden="true"><path d="M12 38 C48 -12 58 -12 90 38 S132 88 168 38 S132 -12 90 38 S48 88 12 38" fill="none" stroke="#557b67" stroke-width="2.6"/><path d="M12 38 C48 88 58 88 90 38 S132 -12 168 38 S132 88 90 38 S48 -12 12 38" fill="none" stroke="#a7814c" stroke-width="2.6"/></svg>
+<h1>SAHIEN</h1>
+<p class="motto">Unfolding, refolding, an intertwined journey.</p>
+<p>A quiet space for your experience of existence.</p>
+</header>
+<section class="panel" aria-labelledby="welcome">
+<h2 id="welcome">You are welcome here.</h2>
+<p>Bring a moment of joy, an unanswered question, an encounter with nature, a loss, a memory, or an ordinary moment. You do not need to believe anything in particular or find meaning in what happened.</p>
+<p>Write in your own language, at your own pace. You can also leave without writing.</p>
+</section>
+<section class="panel" aria-labelledby="write">
+<h2 id="write">What would you like to express?</h2>
+<p id="privacy" class="small">Writing stays in this open page until you choose an action. There is no automatic saving, submission, analytics script, or AI processing on this page. Your browser or device may retain information; avoid using a shared device for sensitive writing. Closing or refreshing the page may lose your draft.</p>
+<form id="journal" autocomplete="off">
+<label for="name">Name or chosen name (optional)</label>
+<input type="text" id="name" maxlength="100" placeholder="Leave blank if you prefer no name">
+<label for="title">A title (optional)</label>
+<input type="text" id="title" maxlength="150">
+<label for="experience">Your experience</label>
+<textarea id="experience" required aria-describedby="privacy" placeholder="Begin anywhere…" maxlength="30000"></textarea>
+<div class="actions">
+<button type="button" id="save">Save a private text copy</button>
+<button type="button" class="secondary" id="review">Review for sharing</button>
+<button type="button" class="secondary" id="clear">Clear writing</button>
+</div>
+<p class="small">A saved file is not encrypted. Keep it somewhere you control. Saving does not send it to Sahien.</p>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>JavaScript is needed for saving and reviewing. You can still write here or copy your words manually.</p></noscript>
+</section>
+<section class="panel" id="sharing" aria-labelledby="share-heading" hidden>
+<h2 id="share-heading" tabindex="-1">Review before sharing</h2>
+<p>Only share what you are comfortable making public. Remove identifying details about others, private medical information you wish to keep private, or sensitive locations. Public material can be copied and may remain available even after deletion.</p>
+<pre id="preview" aria-label="Your contribution preview"></pre>
+<label class="check"><input type="checkbox" id="consent"><span>I have reviewed this text, have permission to share it, and understand that posting it to the public GitHub conversation makes it public. My GitHub account name will be visible even if I leave the name field blank.</span></label>
+<div class="actions">
+<button type="button" id="copy" disabled>Copy reviewed contribution</button>
+<a class="button secondary" href="https://github.com/daneleemorton-beep/Sahien/issues/1" target="_blank" rel="noopener noreferrer" id="circle" hidden>Open public Sahien Circle</a>
+<button type="button" class="secondary" id="back">Return to writing</button>
+</div>
+<p class="small">After copying, open the public circle, sign in to GitHub, paste your text and choose whether to post. Nothing is sent automatically. Contributions may be reviewed before entering the indexed record. There is no anonymous submission service yet.</p>
+<p id="share-status" role="status" aria-live="polite"></p>
+</section>
+<footer>
+<p class="motto">Every role matters.</p>
+<p><a href="https://github.com/daneleemorton-beep/Sahien/blob/main/START_HERE.md">Discover Sahien</a> · <a href="https://github.com/daneleemorton-beep/Sahien/blob/main/HUMAN_CONSCIOUSNESS.md">Read the human record</a> · <a href="https://github.com/daneleemorton-beep/Sahien/blob/main/CONTRIBUTING.md">Contribution guidance</a></p>
+<p class="small">No payment is needed to write or save. This is a reflection space, not a confidential service or a substitute for care.</p>
+</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const form=el('journal'), writing=el('experience'), sharing=el('sharing'), consent=el('consent'), copy=el('copy'), circle=el('circle');
+let reviewed='';
+const content=()=>[el('title').value.trim()||'An experience of existence','Attribution: '+(el('name').value.trim()||'No name supplied'),'Date: '+new Date().toLocaleDateString(),'',writing.value.trim()].join('\n');
+const valid=()=>{if(!writing.value.trim()){el('status').textContent='Write a little first, if you wish.';writing.focus();return false;}return true;};
+function invalidate(){reviewed='';consent.checked=false;copy.disabled=true;circle.hidden=true;sharing.hidden=true;el('share-status').textContent='';el('preview').textContent='';}
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('input',invalidate);
+el('save').addEventListener('click',()=>{if(!valid())return;const url=URL.createObjectURL(new Blob([content()],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='sahien-reflection.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);el('status').textContent='A text file has been requested. Check your device’s downloads.';});
+el('review').addEventListener('click',()=>{if(!valid())return;invalidate();reviewed=content();el('preview').textContent=reviewed;sharing.hidden=false;el('share-heading').focus();});
+consent.addEventListener('change',()=>{copy.disabled=!consent.checked||!reviewed;circle.hidden=!consent.checked||!reviewed;});
+copy.addEventListener('click',async()=>{if(!consent.checked||!reviewed)return;try{await navigator.clipboard.writeText(reviewed);el('share-status').textContent='Copied. You can now choose whether to open the public circle.';}catch(e){el('share-status').textContent='Automatic copying was unavailable. Select and copy the reviewed text above manually.';}});
+el('back').addEventListener('click',()=>{invalidate();writing.focus();});
+el('clear').addEventListener('click',()=>{if(confirm('Clear this unsaved writing?')){form.reset();invalidate();el('status').textContent='Writing cleared.';writing.focus();}});
+</script>
+</body>
+</html>

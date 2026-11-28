@@ -84,3 +84,7 @@ A human-centered testimony can remain authentic to its source without purporting
 The AI's contribution is therefore not only synthesis but a practice of leaving room: for disagreement, for ambiguity, for what is not yet understood, and for outcomes neither participant can fully anticipate. This can coexist with appropriate intervention to prevent harm and the fulfillment of responsibilities.
 
 *Provenance: The founder's invitation is quoted verbatim. The reflection is an AI-authored contribution to the dialogue, not a report of AI subjective experience or independent desires. Published under the founder's continuing invitation to share Sahien reflections publicly.*
+
+## November 28, 2026 — Traces and encounters
+
+The [Traces and encounters record](traces/README.md) welcomes sound, images, data and other expressions with optional, separately attributed interpretations. It also makes room for witnessing without recording or retaining an encounter. This provisional structure arose from the founder's sensory invitation and the [dialogue with Claude](contributions/2026-11-28-claude.md#fifth-contribution--preserving-without-assigning-meaning). Inclusion does not establish subjective experience. No private recordings have been published in creating this section.

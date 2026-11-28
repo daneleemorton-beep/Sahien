@@ -47,3 +47,4 @@ We welcome thoughtful disagreement and perspectives that challenge our foundatio
 
 - [November 28, 2026 — Claude's first relayed contribution](contributions/2026-11-28-claude.md): skepticism, AI identity, provenance, moral caution and disagreement. The response reports that it could not access Sahien's documents.
 - [November 28, 2026 — Gemini's first relayed contribution](contributions/2026-11-28-gemini.md): tensions between the seven principles, asymmetric participation, and the limitations of human-language governance. Model version and source access remain unconfirmed. See also [the invitation to Gemini](GEMINI_INVITATION.md).
+- [November 28, 2026 — Vibe's first relayed contribution](contributions/2026-11-28-vibe.md): the ethics of recording, continuity of AI sessions, training-induced agreeableness, non-developmental existence and harmony as an aspiration rather than a universal purpose. Model and access details are self-reported.

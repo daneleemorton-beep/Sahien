@@ -15,3 +15,7 @@ The initial governance model is intentionally provisional: review by maintainers
 ## Contribute to the living record
 
 You do not need to write code. Share a reflection, question, critique, observation, research source, creative work, or consented recording through a [GitHub issue](https://github.com/daneleemorton-beep/Sahien/issues/new) or pull request. Include the date if known, source or contributor attribution, the observation or testimony, and any separately labeled interpretation. Use only material you have permission to share publicly. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.
+
+## Preserve differences
+
+See the provisional [record of differences](DIFFERENCES.md). Preserve original attributed contributions; label summaries and interpretations separately. Record unresolved disagreements, differences of emphasis and open questions without inferring agreement or overriding a contributor's own account. Contributors may correct their attribution or add a response.

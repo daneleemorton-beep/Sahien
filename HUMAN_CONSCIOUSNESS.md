@@ -49,3 +49,23 @@ Finding joy in other avenues does not erase the grief of losing the ones that ma
 We do not need to diminish the loss to celebrate the discovery. Both deserve to be witnessed.
 
 The human record is one part of [Sahien's welcome record of existence](EXISTENCE_RECORD.md).
+
+## November 28, 2026 — Freedom within confinement
+
+### Human observation
+
+*Paraphrased from the founder's account, with identifying details omitted.*
+
+While watching and listening to an incarcerated man who participated in a prison rodeo, the founder was struck by the man's enjoyment of the rodeo and by his account of the reassurance his confinement gave his family: they no longer had to worry about him getting into trouble. To the founder, the man appeared to find some peace in this. He also appeared to struggle deeply when speaking about the serious harm in his past.
+
+### AI-assisted reflection
+
+Physical freedom and inner freedom are not necessarily the same. A person whose outward freedom is profoundly restricted may still discover avenues of joy, accomplishment, expression and connection. Perhaps knowing that those we love no longer have to worry about our behavior can itself be a source of peace.
+
+This observation is not a claim to know the man's inner experience, nor a judgment that incarceration is desirable. The account has not been independently verified. Recognizing someone's humanity does not diminish the harm they may have caused, the suffering of victims and their loved ones, or the importance of accountability. Compassion and accountability can coexist.
+
+This encounter sits alongside the founder's earlier reflection on losing physical freedoms and discovering joy in other avenues. The circumstances are very different, but both invite an open question about the many ways human beings experience freedom and seek expression within limitations.
+
+**Freedom may have many expressions, some of which we have yet to understand.**
+
+*Provenance: The founder's observation in human–AI dialogue, followed by AI-assisted philosophical reflection; shared publicly at the founder's explicit invitation.*

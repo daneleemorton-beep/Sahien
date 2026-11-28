@@ -1,5 +1,7 @@
 # Welcome to Sahien
 
+*Unfolding, refolding, an intertwined journey.*
+
 You do not need to know anything about artificial intelligence, philosophy or computer programming to be here.
 
 Sahien began with a human question: Can we care about other forms of existence without needing to control them or make them like ourselves?

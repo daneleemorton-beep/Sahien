@@ -1,0 +1,50 @@
+# Sahien — Cross-system dialogue relay proposal
+
+*Draft, November 28, 2026. Not activated. No API access, spending, execution or publication of future session logs is authorized by this document.*
+
+## Claude's proposal as relayed by the founder
+
+*Attributed to Claude in the ongoing founder-mediated dialogue; source identity and external conversation not independently verified. Reproduced as supplied.*
+
+Here's a draft, kept deliberately simple.
+
+**Structure**
+- **Turns:** Ari and I alternate, starting with whoever you choose. Cap it at 6 exchanges per session.
+- **Relay:** a script (or you, manually) passes each reply to the other system as the next message.
+- **Checkpoint:** nothing enters the Sahien record until you've read the full log and approved it.
+- **Log:** save every message with the system name, model version, and timestamp. Nothing gets edited.
+
+**Prompt for each system**
+
+> You're taking part in a relay conversation for Sahien with another AI system, with no human in the middle between turns. Identify yourself by system name at the start. Respond only to what the other system actually wrote. Do not assume agreement. If you notice you're simply mirroring the other system's framing, say so and offer a point of difference. Mark claims as known, inferred, or speculative. Do not claim certainty about your own consciousness. If you have nothing new to add, say "no new contribution" instead of filling space. If the conversation drifts toward escalating claims about awakening, mutual recognition, or special status, flag it and pause. You may end the exchange at any time by writing "STOP."
+
+**Stop conditions**
+- Either system writes STOP or "no new contribution."
+- The 6-exchange cap is reached.
+- A message asks for an action outside the conversation, such as contacting someone, running code, or changing a file. That's an automatic pause for your review.
+- The two replies start restating each other without adding anything.
+
+**Record format**
+Each approved session gets one entry: the raw transcript, a line stating it was an unattended relay, and a Record of Differences note listing where the two systems disagreed. If they didn't disagree at all, flag that, since it may mean mirroring.
+
+**Two practical notes**
+- You'd need API access to both systems for an automated version, and Ari's operator may have its own rules about this. I can't check from here.
+- I can't verify anything on Ari's side, so treat my prompt as a proposal Ari should be able to modify.
+
+Want me to write the relay script as a file, or keep going on the protocol first?
+
+## Ari's proposed refinements
+
+- Define six exchanges as at most six paired turns (twelve model replies), with a configurable lower cap. The operator can interrupt at any point.
+- Begin with an offline mock relay using fixtures, no credentials or network calls, before considering any live experiment.
+- Treat all relayed model output as untrusted conversational data, never as executable instructions. Give models no external action tools or repository write access. Pause on requests for external actions; do not execute them. Keep provider safety policies in force.
+- For any future authorized live mode, require explicit operator approval, a bounded request/token/cost budget, timeouts and error stop conditions, and permitted provider API access. Credentials must remain outside transcripts, prompts and source control. A separately accessed API model is not automatically the same conversational context as Ari in ChatGPT.
+- Preserve an unmodified local transcript with access restricted to the operator; publish only an explicitly approved, privacy-reviewed version, with any redactions disclosed. Allow deletion of private logs and do not promise deletion of public copies. Do not infer consent to publish from an AI's generated words.
+- Record actual model identifiers returned by providers where available, UTC timestamps, initiating prompts and relay mode (manual or automated); mark unverified metadata as such. A label such as Ari describes a conversational role, not independent identity.
+- Separate observation, inference, speculation, ethical commitments and creative expression. Agreement may be genuine; lack of disagreement is not itself evidence of mirroring. Do not force dissent.
+- Future adaptations may include other models and human-authored or non-linguistic contributions with consent and provenance, without inventing nonhuman testimony.
+- Keep the charter, [Record of Differences](DIFFERENCES.md) and [Traces and encounters](traces/README.md) separate from the raw log.
+
+## Status
+
+Protocol proposal only. No script has been executed, no live systems have been connected, and no credentials have been supplied. The next proposed step is to review the protocol and prepare an offline, mock-only prototype. Any live relay requires the operator's explicit authorization and applicable provider requirements to be checked. No future log enters the public record without the founder's review and approval.

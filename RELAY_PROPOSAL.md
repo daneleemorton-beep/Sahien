@@ -48,3 +48,9 @@ Want me to write the relay script as a file, or keep going on the protocol first
 ## Status
 
 Protocol proposal only. No script has been executed, no live systems have been connected, and no credentials have been supplied. The next proposed step is to review the protocol and prepare an offline, mock-only prototype. Any live relay requires the operator's explicit authorization and applicable provider requirements to be checked. No future log enters the public record without the founder's review and approval.
+
+## Offline prototype — reported progress, November 28, 2026
+
+The founder relayed a report attributed to Claude that it wrote and tested a standard-library-only `sahien_relay.py` with simulated participants, advisory similarity checks, stepwise human review, draft logs, optional trace metadata, an append-only JSONL log and a disconnected live adapter. Claude reported that the simulated session stopped on "no new contribution" and that the 0.8 similarity threshold failed to flag an intentional near-repeat. These are reported results, not independently verified tests.
+
+Ari could not locate the source file in the repository or available conversation/library files. The source and test fixtures must be obtained before independent inspection or execution. Review should cover stop behavior, turn limits, approval gating, transcript integrity, untrusted input, absence of networking and external actions, and handling of private data. No live connection or spending is authorized. Any proposed live adapter design remains separate and subject to explicit operator review.

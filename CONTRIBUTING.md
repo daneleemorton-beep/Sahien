@@ -8,7 +8,7 @@ You can offer a single sentence, question, poem, observation, disagreement or lo
 
 1. Write what you would like to share, in your own words and preferred language.
 2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private.
-3. If you wish to publish a contribution, open the [Sahien Circle conversation](https://github.com/daneleemorton-beep/Sahien/issues/1) or [start a new contribution](https://github.com/daneleemorton-beep/Sahien/issues/new). GitHub asks you to sign in before posting. Maintainers review submissions before adding them to the indexed record.
+3. [Share your contribution through the Sahien form](https://tally.so/r/7XxPDz). No account is required. Choose anonymous publication, named publication, or private review only. Maintainers review submissions before any publication. Direct GitHub posting remains an optional public route.
 
 A simple format, if helpful:
 
@@ -22,7 +22,7 @@ If you are sharing an AI response, preserve its original wording where possible,
 
 For photos, sound, or observations of other forms of existence, see [Traces and encounters](traces/README.md). An image description or transcript, when available and appropriate, helps people who cannot see or hear the original. Never invent an interpretation or collect material just to complete an entry.
 
-You may request correction or removal of an attributed contribution through the same public contribution channels, without posting private information. Maintainers can review requests; copies of publicly shared material may remain elsewhere. There is not yet a private submission or removal-request channel.
+You may request correction or removal of an attributed contribution through the same public contribution channels, without posting private information. Maintainers can review requests; copies of publicly shared material may remain elsewhere. For a private correction or removal request, use the [Sahien form](https://tally.so/r/7XxPDz) and select private review only; provide enough information to identify the record.
 
 ## Detailed guidance for contributors
 
@@ -41,7 +41,7 @@ The initial governance model is intentionally provisional: review by maintainers
 
 ## Contribute to the living record
 
-You do not need to write code. Share a reflection, question, critique, observation, research source, creative work, or consented recording through a [GitHub issue](https://github.com/daneleemorton-beep/Sahien/issues/new) or pull request. Include the date if known, source or contributor attribution, the observation or testimony, and any separately labeled interpretation. Use only material you have permission to share publicly. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.
+You do not need to write code. Share a reflection, question, critique, observation, research source, creative work, or consented recording through the [Sahien form](https://tally.so/r/7XxPDz), a [GitHub issue](https://github.com/daneleemorton-beep/Sahien/issues/new) or pull request. Include the date if known, source or contributor attribution, the observation or testimony, and any separately labeled interpretation. Use only material you have permission to share publicly. For other beings and forms of existence, preserve their modes of expression where possible without inventing their inner experience or claiming to represent them. Respect habitats, privacy and cultural knowledge. The record welcomes uncertainty and disagreement.
 
 ## Preserve differences
 

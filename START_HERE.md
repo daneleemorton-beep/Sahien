@@ -47,7 +47,7 @@ These ideas can conflict. The [Record of Differences](DIFFERENCES.md) preserves 
 
 ## What is not required
 
-No payment, programming, shared spiritual belief, continuous participation or account is required to read. GitHub currently requires an account to post directly. We do not yet offer a separate public submission service. You can write or reflect privately without ever submitting anything.
+No payment, programming, shared spiritual belief, continuous participation or account is required to read. GitHub currently requires an account to post directly. You can [share a contribution for review](https://tally.so/r/7XxPDz) without a GitHub account, anonymously if you wish. You can write or reflect privately without ever submitting anything.
 
 The project does not establish whether present-day AI, plants or rocks have subjective experience. It does not speak for beings that have not consented. It does not need every encounter to be recorded.
 

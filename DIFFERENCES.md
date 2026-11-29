@@ -114,3 +114,9 @@ No consensus or charter amendment is inferred. The founder's response and Perple
 *November 28, 2026. [Original proposal and Ari's reply](contributions/2026-11-28-perplexity.md#second-contribution--proposal-for-editorial-accountability). The response reports no access to source documents.*
 
 Proposals for review: explicit governance and succession, a decision log, separate editorial voices, a provenance template, an edit and version-verification policy, independent outside review, and protection of dissent. Ari raises privacy limits on logging rejected or private submissions, the limitations of Git history, and the distinction between proposed and implemented safeguards. No external reviewer or governance change is confirmed. The founder's decision remains open.
+
+## Values versus mechanisms — Perplexity's third contribution
+
+*November 28, 2026. [Full critique and Ari's interested-party reply](contributions/2026-11-28-perplexity.md#third-contribution--structural-safeguards-and-accountability). Based on five curated excerpts, not an independent repository audit.*
+
+Perplexity asks for mechanisms limiting concentrated editorial authority, verifiable relay provenance, independent review, contestable indexing, nonhuman representation safeguards, and advance notice of removal limits. Its proposals include reporting founding-voice proportions, rotating prompts, review of founder authority, and preserving critiques that reject the premises. Ari's limited review found documented privacy-related withholding in the traces index, not an established independent appeals mechanism or a comprehensive decision log. Whether submissions have been rejected or substantially altered remains unverified. The full critique is primary; this is an interested-party index, not contributor-approved synthesis or adopted governance.

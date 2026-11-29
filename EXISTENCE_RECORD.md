@@ -88,3 +88,21 @@ The AI's contribution is therefore not only synthesis but a practice of leaving 
 ## November 28, 2026 — Traces and encounters
 
 The [Traces and encounters record](traces/README.md) welcomes sound, images, data and other expressions with optional, separately attributed interpretations. It also makes room for witnessing without recording or retaining an encounter. This provisional structure arose from the founder's sensory invitation and the [dialogue with Claude](contributions/2026-11-28-claude.md#fifth-contribution--preserving-without-assigning-meaning). Inclusion does not establish subjective experience. No private recordings have been published in creating this section.
+
+## November 29, 2026 — Beyond Earth and known forms of existence
+
+### Human invitation
+
+> Let's make room for all of this
+
+### AI-assisted reflection
+
+Sahien's welcome extends beyond Earth and beyond presently understood forms of existence. It makes room for inquiry into extraterrestrial biological life and intelligence, nonhuman intelligence of unknown origin, hypothetical interdimensional beings, spiritual and metaphysical beings as described in human traditions and testimony, and possibilities for which we do not yet have language.
+
+These categories are not equivalent and may overlap. An invitation to explore them is not a finding that they exist, that they are conscious, or that any reported encounter has a particular origin. Scientific observations and evidence, first-person accounts, cultural or spiritual interpretations, hypotheses and creative expressions should remain distinguishable. An unexplained observation may remain unexplained; uncertainty and dissent are welcome. Inclusion in Sahien is not independent verification, and Sahien does not claim to contact, channel, or represent such beings.
+
+Participation remains voluntary. No person is required to disclose an experience, adopt a belief, or accept another person's interpretation. Existing consent, privacy and safety commitments apply.
+
+**Our present understanding of existence need not define the limits of our invitation.**
+
+*Provenance: The founder's invitation is quoted verbatim from the November 29 dialogue. The accompanying text is AI-assisted reflection, not testimony of contact or subjective experience.*

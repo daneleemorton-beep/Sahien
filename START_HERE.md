@@ -23,6 +23,10 @@ It has become an open exploration of life, consciousness, difference and partner
 
 You can read in any order, read only one page, or leave without contributing.
 
+## Continuing across systems
+
+[Read the continuity guide](SAHIEN_CONTINUITY.md), [history](CONTINUITY_HISTORY.md) or [backup guide](BACKUP.md). These help new readers orient themselves without assuming a previous participant's identity or memory.
+
 ## Seven ideas in everyday language
 
 This is a short reading aid, not a replacement for the [original charter](CHARTER.md).

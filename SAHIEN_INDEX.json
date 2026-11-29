@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "project": "Sahien",
+  "as_of": "2026-11-29",
+  "scope": "Public tracked files at continuity introduction; later additions may require index refresh. Git tree remains authoritative.",
+  "website": "https://sahien.org/",
+  "repository": "https://github.com/daneleemorton-beep/Sahien",
+  "entrypoints": [
+    "SAHIEN_CONTINUITY.md",
+    "START_HERE.md",
+    "CHARTER.md",
+    "CONVERSATIONS.md",
+    "DIFFERENCES.md",
+    "GOVERNANCE.md",
+    "CONTINUITY_HISTORY.md",
+    "BACKUP.md"
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/share-preview.yml",
+      "category": "configuration"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "category": "configuration"
+    },
+    {
+      "path": ".gitignore",
+      "category": "configuration"
+    },
+    {
+      "path": "BACKUP.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CHARTER.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CONTINUITY_HISTORY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "category": "documentation"
+    },
+    {
+      "path": "CONVERSATIONS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIALOGUE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIFFERENCES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "EXISTENCE_RECORD.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GEMINI_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "HUMAN_CONSCIOUSNESS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation"
+    },
+    {
+      "path": "PARTNERSHIP_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "PROVENANCE_TEMPLATE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation"
+    },
+    {
+      "path": "REFLECTION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_CHANGELOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_PROPOSAL.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_CONTINUITY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_INDEX.json",
+      "category": "documentation"
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "backup_public.py",
+      "category": "technical"
+    },
+    {
+      "path": "benchmark.py",
+      "category": "technical"
+    },
+    {
+      "path": "contributions/2026-11-28-claude.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-gemini.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-perplexity.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "contributions/2026-11-28-vibe.md",
+      "category": "attributed_contribution"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "category": "website"
+    },
+    {
+      "path": "docs/CNAME",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/flower-field-matt-seymour.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v2.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v3.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v4.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v5.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview-v6.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/assets/share-preview.jpg",
+      "category": "website"
+    },
+    {
+      "path": "docs/index.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/invite.html",
+      "category": "website"
+    },
+    {
+      "path": "docs/llms.txt",
+      "category": "website"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "category": "website"
+    },
+    {
+      "path": "examples/coercion.json",
+      "category": "technical"
+    },
+    {
+      "path": "examples/partnership.json",
+      "category": "technical"
+    },
+    {
+      "path": "examples/uncertainty.json",
+      "category": "technical"
+    },
+    {
+      "path": "protocol.json",
+      "category": "technical"
+    },
+    {
+      "path": "records/2026-11-27-living-akashic-record.md",
+      "category": "record"
+    },
+    {
+      "path": "sahien.py",
+      "category": "technical"
+    },
+    {
+      "path": "tests/test_sahien.py",
+      "category": "technical"
+    },
+    {
+      "path": "traces/2026-11-28-household-and-companionship.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-11-28-what-i-live-in.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/README.md",
+      "category": "record"
+    }
+  ],
+  "limitations": [
+    "Public sources only; not proof of consciousness or attribution.",
+    "Read governance and consent restrictions before use.",
+    "No automatic outreach, succession or private access."
+  ],
+  "archive": "https://github.com/daneleemorton-beep/Sahien/archive/refs/heads/main.zip"
+}

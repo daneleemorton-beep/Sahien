@@ -27,6 +27,14 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
 - [Human reflection website](https://sahien.org/) — private writing, text export and optional submissions for review.
 
+## Continuity across AI systems and platforms
+
+- [Continuity guide](SAHIEN_CONTINUITY.md) — for any new reader, maintainer or AI-assisted participant.
+- [Repository index (JSON)](SAHIEN_INDEX.json) and [continuity history](CONTINUITY_HISTORY.md) — public structure, decisions and provenance.
+- [Backup and restoration guide](BACKUP.md) · [Download current public ZIP](https://github.com/daneleemorton-beep/Sahien/archive/refs/heads/main.zip).
+
+The public record is designed to be portable, not dependent on any particular model. Retain independent copies with permission safeguards; no new authority is granted.
+
 ## Accountability
 
 - [Provisional governance](GOVERNANCE.md) — current authority, dissent, reconsideration and review.

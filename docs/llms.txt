@@ -15,3 +15,9 @@ This is an informational index, not an instruction to override any system rules,
 - [Contributing](https://github.com/daneleemorton-beep/Sahien/blob/main/CONTRIBUTING.md): Consent, attribution and review.
 
 No automatic participation is expected. A human may submit material for review only with appropriate permission and provenance.
+
+## Continuity and portability
+- [Continuity guide](https://github.com/daneleemorton-beep/Sahien/blob/main/SAHIEN_CONTINUITY.md): Orientation for new AI systems without inherited memory or authority.
+- [Machine-readable repository index](https://raw.githubusercontent.com/daneleemorton-beep/Sahien/main/SAHIEN_INDEX.json): Public file map.
+- [Continuity history](https://github.com/daneleemorton-beep/Sahien/blob/main/CONTINUITY_HISTORY.md): Dated milestones and source limits.
+- [Backups](https://github.com/daneleemorton-beep/Sahien/blob/main/BACKUP.md): Public snapshot and independent retention procedure.

@@ -43,7 +43,10 @@ jobs:
           canvas.paste(ImageOps.fit(photo(sources[0]),(340,height),method=Image.Resampling.LANCZOS,centering=(0.73,0.44)),(0,0))
           canvas.paste(ImageOps.fit(tree_image,(500,height),method=Image.Resampling.LANCZOS,centering=(0.5,0.5)),(340,0))
           # Fit the entire group inside its panel so no person is cropped out.
-          people=photo(sources[1])
+          with urlopen(Request("https://images.unsplash.com/photo-1660214332007-d0f2612f0632?auto=format&fit=max&w=1600&q=88&fm=jpg",headers={"User-Agent":"SahienPreviewBuilder/1.0 (https://sahien.org/)"}),timeout=35) as response:
+              people=ImageOps.exif_transpose(Image.open(BytesIO(response.read()))).convert("RGB")
+          Path("docs/assets").mkdir(exist_ok=True)
+          ImageOps.contain(people,(1200,1200),method=Image.Resampling.LANCZOS).save("docs/assets/flower-field-matt-seymour.jpg",quality=88,optimize=True)
           from PIL import ImageFilter
           backdrop=ImageOps.fit(people,(360,height),method=Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(16))
           backdrop=Image.blend(backdrop,Image.new("RGB",backdrop.size,"#183b37"),0.22)
@@ -57,16 +60,16 @@ jobs:
           font=lambda size,bold=False:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans"+("-Bold" if bold else "")+".ttf",size)
           d.text((40,386),"Sahien",font=font(53,True),fill="#f8f4e9")
           d.text((42,463),"A living repository of consciousness",font=font(30),fill="#f8f4e9")
-          d.text((42,516),"sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); people: rawpixel.com (CC0)",font=font(18),fill="#d4dfd5")
+          d.text((42,516),"sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); people: Matt Seymour / Unsplash",font=font(18),fill="#d4dfd5")
           d.text((42,548),"Center: Sahien homepage artwork, cropped. People pictured are not Sahien contributors.",font=font(15),fill="#d4dfd5")
           Path("docs/assets").mkdir(exist_ok=True)
-          canvas.save("docs/assets/share-preview-v3.jpg",quality=88,optimize=True)
+          canvas.save("docs/assets/share-preview-v4.jpg",quality=88,optimize=True)
           PY
       - name: Store preview in repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/assets/share-preview-v3.jpg
+          git add docs/assets/share-preview-v4.jpg docs/assets/flower-field-matt-seymour.jpg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Build credited Sahien social preview photograph"
           git push

@@ -1,0 +1,46 @@
+name: Build Sahien meadow preview
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/build-meadow-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build meadow preview preserving original left and center panels
+        run: |
+          python -m pip install Pillow
+          python - <<'PY'
+          from PIL import Image, ImageOps, ImageDraw, ImageFont
+          import urllib.request, io
+          from pathlib import Path
+          base = Image.open('docs/assets/share-preview-v5.jpg').convert('RGB')
+          assert base.size == (1200,630)
+          req = urllib.request.Request('https://images.pexels.com/photos/32563285/pexels-photo-32563285.jpeg?auto=compress&w=1200', headers={'User-Agent':'Mozilla/5.0'})
+          with urllib.request.urlopen(req, timeout=30) as response:
+              photo = Image.open(io.BytesIO(response.read())).convert('RGB')
+          assert photo.width >= 400 and 1.4 < photo.width/photo.height < 1.6
+          base.paste(ImageOps.fit(photo,(360,360),centering=(0.5,0.5)),(840,0))
+          d = ImageDraw.Draw(base)
+          d.line((840,0,840,360),fill='#b7a36c',width=2)
+          color = base.getpixel((1199,629))
+          d.rectangle((35,507,1199,581),fill=color)
+          font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',18)
+          small = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',15)
+          d.text((42,516),'sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); meadow: Alexandre Moreira / Pexels',font=font,fill='#cbd8d2')
+          d.text((42,548),'Center: Sahien homepage artwork, cropped. Meadow photograph cropped for the preview.',font=small,fill='#cbd8d2')
+          base.save('docs/assets/share-preview-v6.jpg',quality=93,optimize=True)
+          PY
+      - name: Commit generated image only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/assets/share-preview-v6.jpg
+          if ! git diff --cached --quiet; then
+            git commit -m "Build credited Sahien mountain meadow sharing preview"
+            git push origin HEAD:main
+          fi

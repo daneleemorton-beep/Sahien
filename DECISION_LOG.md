@@ -15,6 +15,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 | 2026-11-28 | [Governance v0.1](GOVERNANCE.md), this log and [provenance template](PROVENANCE_TEMPLATE.md) | Adopted | Founder approved the proposed lightweight safeguards after Perplexity's critique | Human founder; drafted and implemented by Ari under authorization. No independent review or transfer of power. |
 | 2026-11-28 | [Perplexity's four relayed contributions](contributions/2026-11-28-perplexity.md) | Prior publication noted at opening | Preserve outside criticism and distinguish responses from original text | Earlier publication predates this log; model and source access self-reported. No independent transcript audit. |
 
+| 2026-11-28 | [Independent reviewer invitation](https://github.com/daneleemorton-beep/Sahien/issues/2) | Published | Invite independent criticism of public practices without granting access or presuming participation | Founder-authorized; Ari prepared invitation. No reviewer has accepted. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.

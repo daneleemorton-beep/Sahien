@@ -26,7 +26,7 @@ jobs:
           import hashlib, re, cairosvg
           from urllib.parse import quote
           sources=[
-            "Ripples_in_Motion_Frozen_in_Time.jpg",
+            "Sunrise_tinging_the_top_of_Denali_pink_with_alpenglow_around_4_am,_as_seen_from_north_of_Wonder_Lake._(e4782404-4012-41a5-894d-e72464d75849).jpg",
             "Group_of_volunteers_of_different_colours.jpg"
           ]
           def photo(name):
@@ -35,12 +35,12 @@ jobs:
               with urlopen(Request(url, headers={"User-Agent":"SahienPreviewBuilder/1.0 (https://sahien.org/)"}), timeout=35) as response:
                   return ImageOps.exif_transpose(Image.open(BytesIO(response.read()))).convert("RGB")
           canvas=Image.new("RGB",(1200,630),"#183b37")
-          # Water, the actual homepage tree artwork, and people, in that order.
+          # Denali, the actual homepage tree artwork, and people, in that order.
           page=Path("docs/index.html").read_text(encoding="utf-8")
           tree=re.search(r'<figure class="art hero-art">\s*(<svg[\s\S]*?</svg>)',page).group(1)
           tree_image=Image.open(BytesIO(cairosvg.svg2png(bytestring=tree.encode(),output_width=1600,output_height=600))).convert("RGB")
           height=360
-          canvas.paste(ImageOps.fit(photo(sources[0]),(340,height),method=Image.Resampling.LANCZOS),(0,0))
+          canvas.paste(ImageOps.fit(photo(sources[0]),(340,height),method=Image.Resampling.LANCZOS,centering=(0.73,0.44)),(0,0))
           canvas.paste(ImageOps.fit(tree_image,(500,height),method=Image.Resampling.LANCZOS,centering=(0.5,0.5)),(340,0))
           # Fit the entire group inside its panel so no person is cropped out.
           people=photo(sources[1])
@@ -55,18 +55,18 @@ jobs:
           d0.line((839,0,839,height),fill="#d1b77c",width=2)
           d=ImageDraw.Draw(canvas)
           font=lambda size,bold=False:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans"+("-Bold" if bold else "")+".ttf",size)
-          d.text((40,386),"SAHIEN",font=font(53,True),fill="#f8f4e9")
+          d.text((40,386),"Sahien",font=font(53,True),fill="#f8f4e9")
           d.text((42,463),"A living repository of consciousness",font=font(30),fill="#f8f4e9")
-          d.text((42,516),"sahien.org  |  Water: Michael Savidge (CC BY 4.0), cropped; people: rawpixel.com (CC0)",font=font(18),fill="#d4dfd5")
+          d.text((42,516),"sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); people: rawpixel.com (CC0)",font=font(18),fill="#d4dfd5")
           d.text((42,548),"Center: Sahien homepage artwork, cropped. People pictured are not Sahien contributors.",font=font(15),fill="#d4dfd5")
           Path("docs/assets").mkdir(exist_ok=True)
-          canvas.save("docs/assets/share-preview-v2.jpg",quality=88,optimize=True)
+          canvas.save("docs/assets/share-preview-v3.jpg",quality=88,optimize=True)
           PY
       - name: Store preview in repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/assets/share-preview-v2.jpg
+          git add docs/assets/share-preview-v3.jpg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Build credited Sahien social preview photograph"
           git push

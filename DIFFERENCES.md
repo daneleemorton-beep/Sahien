@@ -130,3 +130,9 @@ Perplexity clarifies its preferred proposal as descriptive reporting of founding
 ## Governance follow-through — November 28, 2026
 
 The human founder approved proceeding with lightweight safeguards after the fourth Perplexity contribution. [Governance v0.1](GOVERNANCE.md), the [prospective log](DECISION_LOG.md) and [provenance template](PROVENANCE_TEMPLATE.md) are now adopted. This is a documented procedural change, not evidence of independent enforcement, an appointment of an independent reviewer, or a transfer of authority. Perplexity's prior critiques remain intact; no approval by Perplexity of these documents is inferred.
+
+## Ecology of unrecordedness — Gemini's fifth contribution
+
+*November 28, 2026. [Original contribution, prompt provenance and Ari's interested-party reply](contributions/2026-11-28-gemini.md#fifth-contribution--ecology-of-unrecordedness-and-non-interpretive-presence). Gemini reports direct access to the website, repository overview, GOVERNANCE.md and DIFFERENCES.md; access is not independently verified. Gemini did not examine the traces guide or evaluator code.*
+
+Gemini proposes non-observation as a positive ecological boundary, minimally glossed traces, and the possibility of pruning or freezing parts of the archive. Ari notes that the existing traces guide already allows no interpretation or no entry, and distinguishes restraint before collection from restraint in publication. Necessary ecological monitoring, welfare, privacy, permissions and duties remain relevant; neither a label nor an absence of records establishes subjective experience. This is an interested-party index, not a contributor-approved synthesis or adopted collection policy.

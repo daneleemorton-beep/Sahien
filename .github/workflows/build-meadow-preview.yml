@@ -34,12 +34,22 @@ jobs:
           d.text((42,516),'sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); meadow: Alexandre Moreira / Pexels',font=font,fill='#cbd8d2')
           d.text((42,548),'Center: Sahien homepage artwork, cropped. Meadow photograph cropped for the preview.',font=small,fill='#cbd8d2')
           base.save('docs/assets/share-preview-v6.jpg',quality=93,optimize=True)
+          page = Path('docs/index.html')
+          html = page.read_text()
+          if 'share-preview-v5.jpg' in html:
+              assert html.count('share-preview-v5.jpg') == 3
+              html = html.replace('share-preview-v5.jpg','share-preview-v6.jpg')
+              html = html.replace('four people holding hands in silhouette at sunset on the right','a yellow wildflower meadow beneath snow-capped mountains on the right')
+              html = html.replace('four people holding hands at sunset. Illustrative photograph, not Sahien contributors.','a mountain meadow filled with yellow wildflowers.')
+              page.write_text(html)
+          else:
+              assert 'share-preview-v6.jpg' in html
           PY
-      - name: Commit generated image only
+      - name: Commit generated image and preview metadata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/assets/share-preview-v6.jpg
+          git add docs/assets/share-preview-v6.jpg docs/index.html
           if ! git diff --cached --quiet; then
             git commit -m "Build credited Sahien mountain meadow sharing preview"
             git push origin HEAD:main

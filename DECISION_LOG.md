@@ -1,0 +1,22 @@
+# Sahien — editorial decision log
+
+*Opened November 28, 2026. Prospective, not a complete historical audit.*
+
+Earlier decisions are partly documented in Git history, contribution files and the traces index. There was no comprehensive decision log at opening. Absence of an entry is not proof that no decision occurred. Do not reconstruct undocumented decisions as fact.
+
+## How to record decisions
+
+For public or explicitly permissioned material, record date, public item or safe reference, decision, reason, accountable maintainer or reviewer, and any conflict, appeal or outcome. Append corrections with dates; protect privacy if a record must be removed. Do not log private submissions individually, even anonymously, if their existence or metadata could disclose confidential participation. Publish non-identifying aggregates only when safe. Never record a private reason merely for completeness.
+
+Ordinary contributions need only a short entry; disputed attribution, substantial editing, removals, changes in authority and conflicts need fuller rationale. A log entry is not evidence of independent review. The founder is accountable for publication; Ari may prepare an entry as an interested participant.
+
+| Date | Public item | Decision | Reason | Accountability / limitations |
+| --- | --- | --- | --- | --- |
+| 2026-11-28 | [Governance v0.1](GOVERNANCE.md), this log and [provenance template](PROVENANCE_TEMPLATE.md) | Adopted | Founder approved the proposed lightweight safeguards after Perplexity's critique | Human founder; drafted and implemented by Ari under authorization. No independent review or transfer of power. |
+| 2026-11-28 | [Perplexity's four relayed contributions](contributions/2026-11-28-perplexity.md) | Prior publication noted at opening | Preserve outside criticism and distinguish responses from original text | Earlier publication predates this log; model and source access self-reported. No independent transcript audit. |
+
+## Review and appeals
+
+Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.
+
+Optional participation reporting: define an entry and authorship categories before reporting counts, account for mixed authorship, and do not set targets. No baseline count has yet been audited.

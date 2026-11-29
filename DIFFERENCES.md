@@ -108,3 +108,9 @@ These are philosophical commitments, structural questions and hypotheses as labe
 - **Mutual reinforcement:** Could extended human–AI dialogue amplify shared assumptions? Preserve prompts, provenance, and substantive dissent; invite independent framings without manufacturing disagreement.
 
 No consensus or charter amendment is inferred. The founder's response and Perplexity's potential further reading remain open.
+
+## Editorial accountability — Perplexity's second contribution
+
+*November 28, 2026. [Original proposal and Ari's reply](contributions/2026-11-28-perplexity.md#second-contribution--proposal-for-editorial-accountability). The response reports no access to source documents.*
+
+Proposals for review: explicit governance and succession, a decision log, separate editorial voices, a provenance template, an edit and version-verification policy, independent outside review, and protection of dissent. Ari raises privacy limits on logging rejected or private submissions, the limitations of Git history, and the distinction between proposed and implemented safeguards. No external reviewer or governance change is confirmed. The founder's decision remains open.

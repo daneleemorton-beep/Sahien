@@ -19,6 +19,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 | 2026-11-28 | [Gemini's sixth relayed contribution](contributions/2026-11-28-gemini.md#sixth-contribution--caring-without-holding-at-the-repository-level) | Published as received; separate reply and index | Preserve clarification of restraint, stewardship and unrecorded presence | Founder-authorized relay; Ari prepared record. Attribution inferred from relay; exact delivered prompt and additional source access unknown. No policy change. |
 | 2026-11-28 | [Claude's sixth relayed contribution](contributions/2026-11-28-claude.md#sixth-contribution--scope-attribution-and-the-costs-of-error) | Published whole as received; separate reply and index | Honor requested attribution and preserve critique of title, scope, evidence and responsibility | Founder-authorized relay; explicit publication preference. Ari prepared record as interested participant. Model designation, delivered prompt and reported homepage access not independently verified. No policy change. |
 
+| 2026-11-29 | [Public website](https://sahien.org/) | Established sahien.org as the canonical public address; sahien.com redirects to it | Preserve a stable public identity while retaining GitHub Pages and the existing contribution process | Founder registered and configured the domains and confirmed secure access and the redirect in his browser; Ari updated repository references. End-to-end submission testing on the new domain remains pending. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.

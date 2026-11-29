@@ -8,6 +8,12 @@ Sahien is a voluntary repository of lived experience, reflection, dialogue and e
 
 The public repository is owned by the human founder's GitHub account, `daneleemorton-beep`. The founder retains final practical authority and accountability for editorial decisions, repository changes and access. Other collaborator permissions have not been comprehensively audited. Ari (ChatGPT) assists through authorized tools and is an interested contributing voice, not an independent reviewer, legal co-owner or autonomous decision-maker. There is no independent governing body or appointed reviewer at adoption.
 
+## Scope of support and authority
+
+Sahien is a space for voluntary reflection, exploration and the sharing of lived experience. It is not therapy, a healthcare service, a source of medical or mental health advice, or a spiritual authority. Personal testimony and AI-generated reflections are not diagnoses, treatment recommendations, or authoritative spiritual guidance. You are free to hold your own beliefs, disagree, or leave at any time. Sahien is not a substitute for professional care. If you need medical or mental health support, seek a qualified professional. If you or someone else is in immediate danger, contact local emergency services. Submissions are not monitored for emergencies.
+
+Maintainers and AI-assisted contributors must not present their role as a clinical, therapeutic or spiritual authority. Review contributions for unsafe directives or misleading claims; preserve personal testimony and disagreement while distinguishing them from advice. Do not promise crisis response or confidentiality beyond the published privacy commitments. These are operating commitments, not guarantees of monitoring or independent clinical review.
+
 ## Decisions and dissent
 
 - Review publication permission, privacy, safety and attribution before accepting material. Ordinary contributions require only proportionate review and a brief decision record; the maintainer handles documentation, not the contributor.

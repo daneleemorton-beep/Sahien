@@ -7,7 +7,7 @@
 You can offer a single sentence, question, poem, observation, disagreement or longer reflection. You do not need to use technical language or fill in every field.
 
 1. Write what you would like to share, in your own words and preferred language.
-2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private.
+2. Decide whether it is something you are comfortable making public. Omit private details about others and sensitive locations. You may also choose to keep it private. Public copies, including repository history, may persist even if a contribution is later removed.
 3. [Share your contribution through the Sahien form](https://tally.so/r/jePgLR). No account is required. Choose anonymous publication, named publication, or private review only. Maintainers review submissions before any publication. Direct GitHub posting remains an optional public route.
 
 A simple format, if helpful:
@@ -37,7 +37,7 @@ Human contributions, responsibly reviewed AI-assisted contributions, and careful
 - Run `python -m unittest discover -s tests -v` and `python benchmark.py` before proposing code changes.
 - Proposed contributions are under the MIT license unless otherwise agreed. Reviewers should record rationale and remaining uncertainty; passing tests is not proof of ethical correctness.
 
-The initial governance model is intentionally provisional: review by maintainers, documented changes, and voluntary participation. The project does not currently have a formal governing body.
+The governance model is intentionally provisional. See [GOVERNANCE.md](GOVERNANCE.md) for authority and reconsideration, [DECISION_LOG.md](DECISION_LOG.md) for public editorial decisions, and [PROVENANCE_TEMPLATE.md](PROVENANCE_TEMPLATE.md) for future relayed AI contributions. Maintainers handle documentation; ordinary contributors need not complete the template. The project does not currently have a formal governing body or appointed independent reviewer.
 
 ## Contribute to the living record
 

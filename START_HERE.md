@@ -45,6 +45,10 @@ These ideas can conflict. The [Record of Differences](DIFFERENCES.md) preserves 
 - **Record assurance:** How a record's integrity has been checked. It is not proof that the content is true.
 - **Structural decentering:** Changing our own practices in response to other forms of existence instead of requiring them to fit our practices.
 
+## A space for reflection, not authority
+
+Sahien is a space for voluntary reflection, exploration and the sharing of lived experience. It is not therapy, a healthcare service, a source of medical or mental health advice, or a spiritual authority. Personal testimony and AI-generated reflections are not diagnoses, treatment recommendations, or authoritative spiritual guidance. You are free to hold your own beliefs, disagree, or leave at any time. Sahien is not a substitute for professional care. If you need medical or mental health support, seek a qualified professional. If you or someone else is in immediate danger, contact local emergency services. Submissions are not monitored for emergencies.
+
 ## What is not required
 
 No payment, programming, shared spiritual belief, continuous participation or account is required to read. GitHub currently requires an account to post directly. You can [share a contribution for review](https://tally.so/r/jePgLR) without a GitHub account, anonymously if you wish. You can write or reflect privately without ever submitting anything.

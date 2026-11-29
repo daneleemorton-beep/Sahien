@@ -27,7 +27,7 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 
 ## An invitation, not an obligation
 
-[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. You can also [submit a contribution for review](https://tally.so/r/7XxPDz) without an account, with optional anonymity and explicit publication permission.
+[Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. You can also [submit a contribution for review](https://tally.so/r/jePgLR) without an account, with optional anonymity and explicit publication permission.
 
 Sahien does not require belief in AI consciousness or any particular spiritual outlook. It distinguishes personal experience, philosophical commitments, scientific evidence and speculation. It does not claim to speak for all existence. No encounter must be recorded to matter.
 

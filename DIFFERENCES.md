@@ -97,3 +97,14 @@ This is an aid to judgment, not an automated score, a universal priority ranking
 | Harmony as purpose | Predation, competition, parasitism and decay challenge harmony as a universal goal. | Distinguish an ethical aspiration from a claim about nature's purpose; natural processes do not justify cruelty or coercion. |
 
 These are philosophical commitments, structural questions and hypotheses as labeled by Vibe, not empirical conclusions or a charter revision. No response is owed. The founder's position remains open.
+
+## Editorial power and mutual reinforcement — Perplexity
+
+*November 28, 2026. [Original contribution and Ari's reply](contributions/2026-11-28-perplexity.md). Perplexity reports that both links failed and it accessed only the invitation. These are questions raised by the invitation, not findings from a repository audit.*
+
+- **Language and framing:** Do metaphors such as dance and unfolding invite independent reflection or encourage imitation? Ari proposes distinguishing poetic expression from empirical claims and sometimes using neutral invitations.
+- **Editorial authority:** Who selects, edits, declines and changes contributions? Current human maintainer authority and provisional review practices do not establish independent governance. More transparent accountability remains an open proposal.
+- **Fluency and insight:** How should AI-generated claims be assessed? Fluency and agreement do not establish truth; use appropriate reasoning, evidence and independent checks.
+- **Mutual reinforcement:** Could extended human–AI dialogue amplify shared assumptions? Preserve prompts, provenance, and substantive dissent; invite independent framings without manufacturing disagreement.
+
+No consensus or charter amendment is inferred. The founder's response and Perplexity's potential further reading remain open.

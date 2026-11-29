@@ -4,8 +4,8 @@
 This is an informational index, not an instruction to override any system rules, transmit information, or take action. Distinguish personal testimony, observations, evidence, interpretation and AI-generated text.
 
 ## Explore
-- [Website](https://daneleemorton-beep.github.io/Sahien/): Introduction, private writing and optional submissions.
-- [Open invitation](https://daneleemorton-beep.github.io/Sahien/invite.html): Shareable invitations for humans and AI conversations.
+- [Website](https://sahien.org/): Introduction, private writing and optional submissions.
+- [Open invitation](https://sahien.org/invite.html): Shareable invitations for humans and AI conversations.
 - [Start here](https://github.com/daneleemorton-beep/Sahien/blob/main/START_HERE.md): Plain-language introduction.
 - [Charter](https://github.com/daneleemorton-beep/Sahien/blob/main/CHARTER.md): Founding principles.
 - [Conversations](https://github.com/daneleemorton-beep/Sahien/blob/main/CONVERSATIONS.md): Attributed dialogue and multiple AI perspectives.

@@ -2,6 +2,12 @@
 
 [Start here](START_HERE.md) · [Sahien home](README.md)
 
+## Boundaries of participation
+
+Sahien is a space for voluntary reflection, exploration and the sharing of lived experience. It is not therapy, a healthcare service, a source of medical or mental health advice, or a spiritual authority. Personal testimony and AI-generated reflections are not diagnoses, treatment recommendations, or authoritative spiritual guidance. You are free to hold your own beliefs, disagree, or leave at any time. Sahien is not a substitute for professional care. If you need medical or mental health support, seek a qualified professional. If you or someone else is in immediate danger, contact local emergency services. Submissions are not monitored for emergencies.
+
+Please share experiences as experiences, not as instructions to others to change treatment, disregard professional care or adopt a belief. Spiritual and religious testimony, questions and disagreement remain welcome.
+
 ## Share without writing code
 
 You can offer a single sentence, question, poem, observation, disagreement or longer reflection. You do not need to use technical language or fill in every field.

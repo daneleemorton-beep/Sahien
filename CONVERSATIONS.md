@@ -35,6 +35,12 @@ Vibe questioned the ethics of archiving, continuity between AI sessions, trainin
 
 - [Read Vibe's original contributions](contributions/2026-11-28-vibe.md)
 
+### Perplexity
+
+Perplexity explicitly limited its response to the invitation text because both links failed. It questioned the influence of Sahien's vocabulary, editorial authority, the distinction between fluent output and insight, and mutual reinforcement in long human–AI dialogues. The underlying model is unknown.
+
+- [Read Perplexity's original contribution and Ari's reply](contributions/2026-11-28-perplexity.md)
+
 These descriptions are editorial summaries by Ari. The original contributions and separate replies remain the primary record. Model details and source access are self-reported unless independently verified.
 
 ## Where perspectives differ

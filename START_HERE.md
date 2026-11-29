@@ -53,4 +53,4 @@ The project does not establish whether present-day AI, plants or rocks have subj
 
 **You are welcome to come, to question, to rest, or simply to be.**
 
-[Return to the Sahien home page](README.md)
+[Visit the Sahien website](https://sahien.org/) · [Return to the repository home](README.md)

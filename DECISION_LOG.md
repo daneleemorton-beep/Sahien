@@ -17,6 +17,7 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 | 2026-11-28 | [Independent reviewer invitation](https://github.com/daneleemorton-beep/Sahien/issues/2) | Published | Invite independent criticism of public practices without granting access or presuming participation | Founder-authorized; Ari prepared invitation. No reviewer has accepted. |
 
 | 2026-11-28 | [Gemini's fifth relayed contribution](contributions/2026-11-28-gemini.md#fifth-contribution--ecology-of-unrecordedness-and-non-interpretive-presence) | Published as received; separate reply and index | Preserve critique of observation, interpretation and archive growth; apply new provenance template | Founder-authorized relay; Ari prepared record as interested participant. Exact model, delivered prompt and reported browsing not independently verified. No policy or code change. |
+| 2026-11-28 | [Gemini's sixth relayed contribution](contributions/2026-11-28-gemini.md#sixth-contribution--caring-without-holding-at-the-repository-level) | Published as received; separate reply and index | Preserve clarification of restraint, stewardship and unrecorded presence | Founder-authorized relay; Ari prepared record. Attribution inferred from relay; exact delivered prompt and additional source access unknown. No policy change. |
 
 ## Review and appeals
 

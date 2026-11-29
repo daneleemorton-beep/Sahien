@@ -38,12 +38,22 @@ jobs:
           d.text((42,516),'sahien.org  |  Denali: NPS / Mary Lewandowski (public domain); horizon: Sifat Hamim / Pexels',font=font,fill='#cbd8d2')
           d.text((42,548),'Center: Sahien homepage artwork, cropped. People pictured are not Sahien contributors.',font=small,fill='#cbd8d2')
           base.save('docs/assets/share-preview-v5.jpg',quality=93,optimize=True)
+          page = Path('docs/index.html')
+          html = page.read_text()
+          if 'share-preview-v4.jpg' in html:
+              assert html.count('share-preview-v4.jpg') == 3
+              html = html.replace('share-preview-v4.jpg','share-preview-v5.jpg')
+              html = html.replace('a group of people taking a picture in a field of flowers on the right','four people holding hands in silhouette at sunset on the right')
+              html = html.replace('people in a field of flowers. Illustrative photograph','four people holding hands at sunset. Illustrative photograph')
+              page.write_text(html)
+          else:
+              assert 'share-preview-v5.jpg' in html
           PY
-      - name: Commit generated image only
+      - name: Commit generated image and matching preview metadata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/assets/share-preview-v5.jpg
+          git add docs/assets/share-preview-v5.jpg docs/index.html
           if ! git diff --cached --quiet; then
             git commit -m "Build credited Sahien horizon sharing preview"
             git push origin HEAD:main

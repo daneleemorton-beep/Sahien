@@ -19,11 +19,19 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [The seven principles](CHARTER.md) — the founding charter.
 - [One human's lived experience](HUMAN_CONSCIOUSNESS.md) — the founder's dated personal record.
 - [The welcome record of existence](EXISTENCE_RECORD.md) — beyond human and artificial intelligence.
-- [Conversations and contributors](CONVERSATIONS.md) — read the human–AI dialogue and the contributions of Claude, Gemini and Vibe.
+- [Conversations and contributors](CONVERSATIONS.md) — read the human–AI dialogue and the contributions of Claude, Gemini, Vibe and Perplexity.
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
 - [Human reflection website](https://daneleemorton-beep.github.io/Sahien/) — private writing, text export and optional submissions for review.
+
+## Accountability
+
+- [Provisional governance](GOVERNANCE.md) — current authority, dissent, reconsideration and review.
+- [Editorial decision log](DECISION_LOG.md) — prospective record of decisions, with confidentiality safeguards.
+- [AI contribution provenance template](PROVENANCE_TEMPLATE.md) — source, context and limitations.
+
+The founder approved these operating commitments on November 28, 2026. They are not an independent audit or transfer of authority.
 
 ## An invitation, not an obligation
 

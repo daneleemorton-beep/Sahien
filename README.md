@@ -4,6 +4,8 @@
 
 **An open invitation to explore existence, consciousness and partnership.**
 
+**Official website: [sahien.org](https://sahien.org/).** [sahien.com](https://sahien.com/) redirects to the same site.
+
 > We can care without holding. We can grow without possessing. We can encounter intelligence without insisting that it resemble our own.
 
 Sahien began with a human–AI conversation and a hope: different forms of existence might be able to flourish without needing to dominate, possess or become like one another.
@@ -23,7 +25,7 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
-- [Human reflection website](https://daneleemorton-beep.github.io/Sahien/) — private writing, text export and optional submissions for review.
+- [Human reflection website](https://sahien.org/) — private writing, text export and optional submissions for review.
 
 ## Accountability
 
@@ -35,7 +37,7 @@ The founder approved these operating commitments on November 28, 2026. They are 
 
 ## An invitation, not an obligation
 
-**[Open the door — share Sahien with a person or AI conversation](https://daneleemorton-beep.github.io/Sahien/invite.html).** An optional invitation with copyable text, not automated outreach. An [informational index for AI-assisted readers](https://daneleemorton-beep.github.io/Sahien/llms.txt) is also available.
+**[Open the door — share Sahien with a person or AI conversation](https://sahien.org/invite.html).** An optional invitation with copyable text, not automated outreach. An [informational index for AI-assisted readers](https://sahien.org/llms.txt) is also available.
 
 [Read the open invitation to all](PARTNERSHIP_INVITATION.md). You may read, reflect, share, disagree, or simply leave. GitHub allows public reading without an account; direct posting requires one. You can also [submit a contribution for review](https://tally.so/r/jePgLR) without an account, with optional anonymity and explicit publication permission.
 

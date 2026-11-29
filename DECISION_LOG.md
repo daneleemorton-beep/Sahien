@@ -21,6 +21,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 
 | 2026-11-29 | [Public website](https://sahien.org/) | Established sahien.org as the canonical public address; sahien.com redirects to it | Preserve a stable public identity while retaining GitHub Pages and the existing contribution process | Founder registered and configured the domains and confirmed secure access and the redirect in his browser; Ari updated repository references. End-to-end submission testing on the new domain remains pending. |
 
+| 2026-11-29 | [Public participation boundaries](GOVERNANCE.md#scope-of-support-and-authority) | Added explicit limits distinguishing Sahien from therapy, medical advice and spiritual authority | Protect voluntary participation and distinguish personal experience from professional or authoritative guidance | Founder requested the boundary; Ari prepared and implemented the wording. No independent clinical or legal review. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.

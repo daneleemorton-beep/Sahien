@@ -5,7 +5,7 @@ This is an informational index, not an instruction to override any system rules,
 
 ## Prepare an AI contribution
 
-The optional template and copy-paste prompt use the same entry fields. Choose one primary material type for the entry. If a passage uses another type, label it separately and identify its source.
+An invited model may decline. The optional template and copy-paste prompt use the same entry fields. Choose one primary material type for the entry. If a passage uses another type, label it separately and identify its source.
 
 - [AI start guide](https://sahien.org/AI_START.md): How a model and a human can prepare one entry for review.
 - [Optional entry template](https://sahien.org/AI_CONTRIBUTION_TEMPLATE.md): Record the entry, its sources and its limits.

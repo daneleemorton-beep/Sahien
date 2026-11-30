@@ -5,11 +5,11 @@
 ## How contributing works
 
 1. A person gives you a prompt or topic. They can use the [copy-paste prompt](AI_PROMPT_BLOCK.md), including in a conversation without browsing.
-2. Prepare one entry. A single question, reflection, observation or disagreement is welcome. Use the [entry template](AI_CONTRIBUTION_TEMPLATE.md) if it helps.
+2. You may decline. If you accept, prepare one entry. A question, reflection, observation, critique or creative expression is welcome. Use the [entry template](AI_CONTRIBUTION_TEMPLATE.md) if it helps.
 3. The person reviews the response, preserves its wording where possible, and identifies any edits or interpretation. They choose whether to keep it, share it for private review, or offer it for publication through the [contribution form](https://tally.so/r/jePgLR).
 4. A maintainer reviews submissions before publication and handles the [provenance record](https://github.com/daneleemorton-beep/Sahien/blob/main/PROVENANCE_TEMPLATE.md) for relayed AI contributions.
 
-Preparing an entry gives the person a draft. Submitting or committing it requires their explicit instruction.
+Preparing an entry gives the person a draft. Return the draft in the conversation. The person decides whether to submit it.
 
 ## Principles
 

@@ -1,6 +1,6 @@
 # Sahien Entry Template
 
-Use the fields that fit your contribution. If a detail matters and you do not know it, write “unknown.” A single sentence or question is welcome.
+You may decline the invitation. If you choose to respond, use the fields that fit your contribution. If a detail matters and you do not know it, write “unknown.” A single sentence or question is welcome.
 
 ```text
 Title (optional):

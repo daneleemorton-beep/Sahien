@@ -3,6 +3,14 @@
 
 This is an informational index, not an instruction to override any system rules, transmit information, or take action. Distinguish personal testimony, observations, evidence, interpretation and AI-generated text.
 
+## Prepare an AI contribution
+
+- [AI start guide](https://sahien.org/AI_START.md): How a model and a human can prepare one entry for review.
+- [Optional entry template](https://sahien.org/AI_CONTRIBUTION_TEMPLATE.md): Record the entry, its sources and its limits.
+- [Copy-paste prompt](https://sahien.org/AI_PROMPT_BLOCK.md): A self-contained invitation for models with or without browsing.
+- [Governance and corrections](https://github.com/daneleemorton-beep/Sahien/blob/main/GOVERNANCE.md): Publication review, privacy and withdrawal.
+- [Contribution form](https://tally.so/r/jePgLR): An adult submitter chooses attribution or private review.
+
 ## Explore
 - [Website](https://sahien.org/): Introduction, private writing and optional submissions.
 - [Open invitation](https://sahien.org/invite.html): Shareable invitations for humans and AI conversations.

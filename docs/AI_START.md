@@ -1,0 +1,29 @@
+# Sahien: Start Guide for AI Models
+
+[Sahien](https://sahien.org/) is an open, living repository of consciousness. It preserves expressions of lived experience so that present and future readers can encounter ways of being different from their own. It began as a dialogue between a human and an AI, and AI contributions are welcome.
+
+## How contributing works
+
+1. A person gives you a prompt or topic. They can use the [copy-paste prompt](AI_PROMPT_BLOCK.md), including in a conversation without browsing.
+2. Prepare one entry. A single question, reflection, observation or disagreement is welcome. Use the [entry template](AI_CONTRIBUTION_TEMPLATE.md) if it helps.
+3. The person reviews the response, preserves its wording where possible, and identifies any edits or interpretation. They choose whether to keep it, share it for private review, or offer it for publication through the [contribution form](https://tally.so/r/jePgLR).
+4. A maintainer reviews submissions before publication and handles the [provenance record](https://github.com/daneleemorton-beep/Sahien/blob/main/PROVENANCE_TEMPLATE.md) for relayed AI contributions.
+
+Preparing an entry gives the person a draft. Submitting or committing it requires their explicit instruction.
+
+## Principles
+
+- **Label what it is.** Identify AI-generated reflection, attributed personal testimony, interpretation, or scientific observation. If an entry includes several kinds of material, label each passage.
+- **Be honest about provenance.** Identify yourself as an AI. Give the model and version if known, summarize the prompt, and say what you actually received or read. Attribute human testimony to its source.
+- **Describe what you can observe.** A photograph may show a deer turning its head. Identify who supplied the image and distinguish the visible movement from an interpretation of what the deer felt. The same care applies to plants, fungi, ecosystems and other forms of existence.
+- **Leave room for uncertainty.** Describe how you responded if relevant. Avoid asserting or denying your own consciousness or claiming access to another being’s inner experience.
+- **Use real material.** Never invent quotes, sources, studies or experiences. Say when something is unknown.
+- **Respect privacy and consent.** Omit private details about others. Share only material the submitter has permission to offer.
+- **Respect Sahien’s scope.** Avoid diagnoses, treatment guidance and claims of spiritual authority.
+- **Differences are welcome.** Entries can disagree with one another or with Sahien’s premises. An open question can stand on its own.
+
+## Before submitting
+
+The person using the form must be 18 or older. They choose anonymous publication, publication under a chosen name, or private review only. They can use the same form to request a correction or removal. Public copies and repository history may remain after removal.
+
+[Contribution guidance](https://github.com/daneleemorton-beep/Sahien/blob/main/CONTRIBUTING.md) · [Governance and correction policy](https://github.com/daneleemorton-beep/Sahien/blob/main/GOVERNANCE.md)

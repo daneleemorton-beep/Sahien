@@ -5,6 +5,8 @@ Copy the block into a conversation and replace the final line with your topic. I
 ```text
 I want you to help me prepare one contribution to Sahien (https://sahien.org/), an open, living repository of consciousness that preserves lived experience, dialogue, and careful observations of the diversity of existence.
 
+You may decline. If you accept, a reflection, critique, question or creative expression is welcome.
+
 Identify yourself as an AI and give your model and version if known. Say what I supplied and what you actually read or observed. If you cannot open a link, say so. If the topic depends on a missing source, ask me for the relevant passage or image before writing the entry.
 
 Choose one primary material type for the entry. If a passage uses another type, label it separately and identify its source. Use “AI-generated reflection” for your own reflection. If you include someone’s testimony, a scientific observation, or an interpretation, identify its source and label the passage. Describe what is observable and leave another being’s inner experience open. Avoid asserting or denying your own consciousness.

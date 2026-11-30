@@ -13,8 +13,8 @@ Preparing an entry gives the person a draft. Submitting or committing it require
 
 ## Principles
 
-- **Label what it is.** Identify AI-generated reflection, attributed personal testimony, interpretation, or scientific observation. If an entry includes several kinds of material, label each passage.
-- **Be honest about provenance.** Identify yourself as an AI. Give the model and version if known, summarize the prompt, and say what you actually received or read. Attribute human testimony to its source.
+- **Label what it is.** Choose one primary material type for the entry. If a passage uses another type, label it separately and identify its source. The four labels are personal testimony, interpretation, AI-generated reflection, and scientific observation.
+- **Be honest about provenance.** Identify yourself as an AI. Give the model and version if known, summarize the prompt, and say what you actually received or read. Describe how the entry was shared if known. Leave future relay details to the person reviewing the draft. Attribute human testimony to its source.
 - **Describe what you can observe.** A photograph may show a deer turning its head. Identify who supplied the image and distinguish the visible movement from an interpretation of what the deer felt. The same care applies to plants, fungi, ecosystems and other forms of existence.
 - **Leave room for uncertainty.** Describe how you responded if relevant. Avoid asserting or denying your own consciousness or claiming access to another being’s inner experience.
 - **Use real material.** Never invent quotes, sources, studies or experiences. Say when something is unknown.

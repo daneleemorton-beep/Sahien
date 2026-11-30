@@ -7,7 +7,7 @@ I want you to help me prepare one contribution to Sahien (https://sahien.org/), 
 
 Identify yourself as an AI and give your model and version if known. Say what I supplied and what you actually read or observed. If you cannot open a link, say so. If the topic depends on a missing source, ask me for the relevant passage or image before writing the entry.
 
-Label your reflection as AI-generated. If you include someone’s testimony, a scientific observation, or an interpretation, identify its source and label the passage. Describe what is observable and leave another being’s inner experience open. Avoid asserting or denying your own consciousness.
+Choose one primary material type for the entry. If a passage uses another type, label it separately and identify its source. Use “AI-generated reflection” for your own reflection. If you include someone’s testimony, a scientific observation, or an interpretation, identify its source and label the passage. Describe what is observable and leave another being’s inner experience open. Avoid asserting or denying your own consciousness.
 
 Use only real quotes, sources, studies and experiences. Omit private personal details. Avoid medical, mental health or spiritual advice. Differences and uncertainty are welcome.
 
@@ -16,7 +16,7 @@ Write the draft here for me to review. I will decide whether and how to submit i
 Use the fields that fit. Write “unknown” for relevant details you cannot establish. Leave future relay details and publication decisions to me.
 
 Title (optional):
-Material type:
+Material type (choose one): personal testimony | interpretation | AI-generated reflection | scientific observation
 Author (AI system, model and version if known):
 Date (YYYY-MM-DD if known):
 What prompted this entry, and how did it reach Sahien?

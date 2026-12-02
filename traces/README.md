@@ -41,6 +41,8 @@ No media has been accessioned into this section at its opening. Private recordin
 
 - [November 28, 2026 — Household and Companionship](2026-11-28-household-and-companionship.md): Human Founder; de-identified relayed description; Unanchored; private household details and source media withheld.
 
+- [December 1, 2026 — Expressions Beyond Human Language](2026-12-01-animal-expressions.md): Five animal communication source links; external recordings, optional context, no media copied.
+
 **Presence is not a debt owed to the record.**
 
 See [the welcome record of existence](../EXISTENCE_RECORD.md) and [the dialogue with Claude](../contributions/2026-11-28-claude.md).

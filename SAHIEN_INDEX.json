@@ -29,8 +29,16 @@
       "category": "configuration"
     },
     {
+      "path": "backup_public.py",
+      "category": "technical"
+    },
+    {
       "path": "BACKUP.md",
       "category": "documentation"
+    },
+    {
+      "path": "benchmark.py",
+      "category": "technical"
     },
     {
       "path": "CHARTER.md",
@@ -43,90 +51,6 @@
     {
       "path": "CONTRIBUTING.md",
       "category": "documentation"
-    },
-    {
-      "path": "CONVERSATIONS.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DECISION_LOG.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DIALOGUE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "DIFFERENCES.md",
-      "category": "documentation"
-    },
-    {
-      "path": "EXISTENCE_RECORD.md",
-      "category": "documentation"
-    },
-    {
-      "path": "GEMINI_INVITATION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "GOVERNANCE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "HUMAN_CONSCIOUSNESS.md",
-      "category": "documentation"
-    },
-    {
-      "path": "LICENSE",
-      "category": "documentation"
-    },
-    {
-      "path": "PARTNERSHIP_INVITATION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "PROVENANCE_TEMPLATE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "README.md",
-      "category": "documentation"
-    },
-    {
-      "path": "REFLECTION.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_CHANGELOG.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELAY_PROPOSAL.md",
-      "category": "documentation"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_CONTINUITY.md",
-      "category": "documentation"
-    },
-    {
-      "path": "SAHIEN_INDEX.json",
-      "category": "documentation"
-    },
-    {
-      "path": "START_HERE.md",
-      "category": "documentation"
-    },
-    {
-      "path": "backup_public.py",
-      "category": "technical"
-    },
-    {
-      "path": "benchmark.py",
-      "category": "technical"
     },
     {
       "path": "contributions/2026-11-28-claude.md",
@@ -145,11 +69,27 @@
       "category": "attributed_contribution"
     },
     {
+      "path": "CONVERSATIONS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DECISION_LOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIALOGUE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "DIFFERENCES.md",
+      "category": "documentation"
+    },
+    {
       "path": "docs/.nojekyll",
       "category": "website"
     },
     {
-      "path": "docs/CNAME",
+      "path": "docs/animal-expressions.html",
       "category": "website"
     },
     {
@@ -181,6 +121,10 @@
       "category": "website"
     },
     {
+      "path": "docs/CNAME",
+      "category": "website"
+    },
+    {
       "path": "docs/index.html",
       "category": "website"
     },
@@ -209,16 +153,76 @@
       "category": "technical"
     },
     {
+      "path": "EXISTENCE_RECORD.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GEMINI_INVITATION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "GOVERNANCE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "HUMAN_CONSCIOUSNESS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "LICENSE",
+      "category": "documentation"
+    },
+    {
+      "path": "PARTNERSHIP_INVITATION.md",
+      "category": "documentation"
+    },
+    {
       "path": "protocol.json",
       "category": "technical"
+    },
+    {
+      "path": "PROVENANCE_TEMPLATE.md",
+      "category": "documentation"
+    },
+    {
+      "path": "README.md",
+      "category": "documentation"
     },
     {
       "path": "records/2026-11-27-living-akashic-record.md",
       "category": "record"
     },
     {
+      "path": "REFLECTION.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_CHANGELOG.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELAY_PROPOSAL.md",
+      "category": "documentation"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_CONTINUITY.md",
+      "category": "documentation"
+    },
+    {
+      "path": "SAHIEN_INDEX.json",
+      "category": "documentation"
+    },
+    {
       "path": "sahien.py",
       "category": "technical"
+    },
+    {
+      "path": "START_HERE.md",
+      "category": "documentation"
     },
     {
       "path": "tests/test_sahien.py",
@@ -230,6 +234,10 @@
     },
     {
       "path": "traces/2026-11-28-what-i-live-in.md",
+      "category": "record"
+    },
+    {
+      "path": "traces/2026-12-01-animal-expressions.md",
       "category": "record"
     },
     {

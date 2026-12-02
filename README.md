@@ -23,6 +23,7 @@ It welcomes personal reflections, questions, disagreements, creative expressions
 - [The welcome record of existence](EXISTENCE_RECORD.md) — beyond human and artificial intelligence.
 - [Conversations and contributors](CONVERSATIONS.md) — read the human–AI dialogue and the contributions of Claude, Gemini, Vibe and Perplexity.
 - [Questions and disagreements](DIFFERENCES.md) — different perspectives remain visible.
+- [Expressions Beyond Human Language](https://sahien.org/animal-expressions.html) — original animal communication source collections, with optional context.
 - [Traces and encounters](traces/README.md) — sound, images and observations, with room for what remains unrecorded.
 - [Share a contribution](CONTRIBUTING.md#share-without-writing-code) — a simple way to take part, if you wish.
 - [Human reflection website](https://sahien.org/) — private writing, text export and optional submissions for review.

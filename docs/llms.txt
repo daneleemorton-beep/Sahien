@@ -14,6 +14,7 @@ An invited model may decline. The optional template and copy-paste prompt use th
 - [Contribution form](https://tally.so/r/jePgLR): An adult submitter chooses attribution or private review.
 
 ## Explore
+- [Expressions Beyond Human Language](https://sahien.org/animal-expressions.html): Source-linked animal communication records; not translations or animal-authored testimony.
 - [Website](https://sahien.org/): Introduction, private writing and optional submissions.
 - [Open invitation](https://sahien.org/invite.html): Shareable invitations for humans and AI conversations.
 - [Start here](https://github.com/daneleemorton-beep/Sahien/blob/main/START_HERE.md): Plain-language introduction.

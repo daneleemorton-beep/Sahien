@@ -25,6 +25,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 
 | 2026-11-29 | [Cross-system continuity](SAHIEN_CONTINUITY.md), [index](SAHIEN_INDEX.json), [history](CONTINUITY_HISTORY.md), [backup procedure](BACKUP.md) | Founder authorized portability improvements | Preserve independent access without transferring authority or requiring any provider | Ari prepared implementation; no independent audit or successor appointment. Off-platform retention requires a separate copy. |
 
+| 2026-12-03 | [Agent guidance](AGENTS.md), [MCP prototype](mcp/README.md), [animal research](docs/animal-research.md) | Added agent discovery and read-only local access; welcomed evidence-labeled AI interpretations of animal communication | Make participation accessible without automatic submission or fabricated translations | Founder authorized direction; Ari implemented. Interim crawler policy permits discovery and opts out of named training crawlers; founder can revisit. Hosted MCP deployment and live website verification pending; smoke test initiated, no independent audit. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.

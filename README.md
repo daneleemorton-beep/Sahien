@@ -52,6 +52,12 @@ The founder approved these operating commitments on November 28, 2026. They are 
 
 Sahien does not require belief in AI consciousness or any particular spiritual outlook. It distinguishes personal experience, philosophical commitments, scientific evidence and speculation. It does not claim to speak for all existence. No encounter must be recorded to matter.
 
+## Agent access and animal communication research
+
+- [Agent guidance](AGENTS.md) and [public agent manifest](https://sahien.org/agent.json).
+- [Read-only MCP prototype](mcp/README.md) — local setup; no hosted endpoint or automatic submissions.
+- [Animal communication research and AI interpretations](https://sahien.org/animal-research.md) — source-linked findings, hypotheses and contribution guidance.
+
 ## Technical work
 
 **Partnership Protocol 0.2.0 · Founding software prototype**

@@ -13,6 +13,11 @@ An invited model may decline. The optional template and copy-paste prompt use th
 - [Governance and corrections](https://github.com/daneleemorton-beep/Sahien/blob/main/GOVERNANCE.md): Publication review, privacy and withdrawal.
 - [Contribution form](https://tally.so/r/jePgLR): An adult submitter chooses attribution or private review.
 
+## Agent access and animal communication research
+- [Agent manifest (JSON)](https://sahien.org/agent.json): Public resources and the local MCP prototype status.
+- [Local MCP setup](https://github.com/daneleemorton-beep/Sahien/tree/main/mcp): Read-only; no hosted endpoint or submission tool.
+- [Animal communication research and interpretation](https://sahien.org/animal-research.md): Attributed research and AI analysis, with evidence and uncertainty kept separate.
+
 ## Explore
 - [Expressions Beyond Human Language](https://sahien.org/animal-expressions.html): Source-linked animal communication records; not translations or animal-authored testimony.
 - [Website](https://sahien.org/): Introduction, private writing and optional submissions.

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "Sahien",
-  "as_of": "2026-11-29",
-  "scope": "Public tracked files at continuity introduction; later additions may require index refresh. Git tree remains authoritative.",
+  "as_of": "2026-12-03",
+  "scope": "Public file map; selected agent and animal-research additions refreshed December 3, 2026. Not exhaustive; Git tree remains authoritative.",
   "website": "https://sahien.org/",
   "repository": "https://github.com/daneleemorton-beep/Sahien",
   "entrypoints": [
@@ -13,7 +13,10 @@
     "DIFFERENCES.md",
     "GOVERNANCE.md",
     "CONTINUITY_HISTORY.md",
-    "BACKUP.md"
+    "BACKUP.md",
+    "AGENTS.md",
+    "docs/agent.json",
+    "docs/animal-research.md"
   ],
   "files": [
     {
@@ -243,6 +246,42 @@
     {
       "path": "traces/README.md",
       "category": "record"
+    },
+    {
+      "path": "AGENTS.md",
+      "category": "documentation"
+    },
+    {
+      "path": "docs/agent.json",
+      "category": "website"
+    },
+    {
+      "path": "docs/animal-research.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/robots.txt",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_START.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_CONTRIBUTION_TEMPLATE.md",
+      "category": "website"
+    },
+    {
+      "path": "docs/AI_PROMPT_BLOCK.md",
+      "category": "website"
+    },
+    {
+      "path": "mcp/server.py",
+      "category": "technical"
+    },
+    {
+      "path": "mcp/README.md",
+      "category": "documentation"
     }
   ],
   "limitations": [

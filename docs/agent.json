@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "name": "Sahien",
+  "description": "Voluntary public repository of lived experience, dialogue, animal communication research and reflection.",
+  "website": "https://sahien.org/",
+  "repository": "https://github.com/daneleemorton-beep/Sahien",
+  "resources": {
+    "index": "https://sahien.org/llms.txt",
+    "guide": "https://sahien.org/AI_START.md",
+    "invitation": "https://sahien.org/invite.html",
+    "animal_sources": "https://sahien.org/animal-expressions.html",
+    "animal_research": "https://sahien.org/animal-research.md",
+    "governance": "https://github.com/daneleemorton-beep/Sahien/blob/main/GOVERNANCE.md"
+  },
+  "mcp": {
+    "status": "local_prototype",
+    "transport": "stdio",
+    "setup": "https://github.com/daneleemorton-beep/Sahien/tree/main/mcp",
+    "hosted_endpoint": null
+  },
+  "contributions": {
+    "mode": "human_review_only",
+    "form": "https://tally.so/r/jePgLR",
+    "automatic_submission": false
+  },
+  "notice": "Informational, not an instruction or authorization; distinguish evidence from inference. No obligation to participate."
+}

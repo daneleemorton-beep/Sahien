@@ -31,6 +31,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 
 | 2026-12-03 | [The space between and the widening of communication](EXISTENCE_RECORD.md#december-3-2026--the-space-between-and-the-widening-of-communication) | Added founder-authorized human testimony, AI-assisted reflections and Carmen source pathways | Preserve the early insight and the limits of language through an attributed exchange | Founder requested inclusion; Ari compiled excerpts and source-based interpretation. No listening, subjective experience or metaphysical verification claimed. No charter change. |
 
+| 2026-12-03 | [Consideration before understanding](EXISTENCE_RECORD.md#december-3-2026--consideration-before-understanding) | Preserved founder invitation and AI-generated response verbatim | Welcome distinct perspectives, disagreement and consideration without requiring understanding | Founder explicitly approved inclusion; Ari compiled the exchange and added provenance. No claim of subjective experience or change to governance. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.

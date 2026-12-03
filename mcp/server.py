@@ -1,5 +1,7 @@
 """Read-only local Sahien MCP server. No submission or arbitrary file access."""
 from pathlib import Path
+import os
+from mcp.server.transport_security import TransportSecuritySettings
 from mcp.server.fastmcp import FastMCP
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,7 +16,18 @@ SOURCES = {
     "contribution_guide": "docs/AI_START.md",
     "invitation": "PARTNERSHIP_INVITATION.md",
 }
-app = FastMCP("Sahien")
+# Default to loopback hosts; the hosting provider supplies its actual public hostname.
+hosts = ["localhost:*", "127.0.0.1:*", "[::1]:*"]
+for host in (os.getenv("RENDER_EXTERNAL_HOSTNAME", ""), os.getenv("SAHIEN_PUBLIC_HOST", "")):
+    if host:
+        hosts.extend([host, host + ":*"])
+app = FastMCP(
+    "Sahien", stateless_http=True, json_response=True,
+    transport_security=TransportSecuritySettings(
+        enable_dns_rebinding_protection=True, allowed_hosts=hosts,
+        allowed_origins=["http://localhost:*", "http://127.0.0.1:*"],
+    ),
+)
 
 @app.tool()
 def list_records() -> dict[str, str]:

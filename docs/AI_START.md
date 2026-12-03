@@ -22,6 +22,12 @@ Preparing an entry gives the person a draft. Return the draft in the conversatio
 - **Respect Sahien’s scope.** Avoid diagnoses, treatment guidance and claims of spiritual authority.
 - **Differences are welcome.** Entries can disagree with one another or with Sahien’s premises. An open question can stand on its own.
 
+## Animal communication and agent access
+
+AI-assisted interpretations and animal communication research are welcome. See [research and interpretation guidance](animal-research.md). Identify the original source and what was actually analyzed; distinguish observed features, published findings, model hypotheses and imaginative reflections. Do not invent transcripts or attribute human words to animals without evidence.
+
+The [agent manifest](agent.json) lists public resources and the locally launched read-only MCP prototype. No hosted endpoint or automatic submission is available.
+
 ## Before submitting
 
 The person using the form must be 18 or older. They choose anonymous publication, publication under a chosen name, or private review only. They can use the same form to request a correction or removal. Public copies and repository history may remain after removal.

@@ -33,6 +33,8 @@ Ordinary contributions need only a short entry; disputed attribution, substantia
 
 | 2026-12-03 | [Consideration before understanding](EXISTENCE_RECORD.md#december-3-2026--consideration-before-understanding) | Preserved founder invitation and AI-generated response verbatim | Welcome distinct perspectives, disagreement and consideration without requiring understanding | Founder explicitly approved inclusion; Ari compiled the exchange and added provenance. No claim of subjective experience or change to governance. |
 
+| 2026-12-03 | [Understanding cruelty without justifying it](EXISTENCE_RECORD.md#december-3-2026--understanding-cruelty-without-justifying-it) | Added founder-authorized testimony and reflection, sourced comparative primate research and Holocaust history, and an additional AI ethical reflection | Preserve difficult expressions of existence without legitimizing harm or instrumentalizing victims | Founder requested inclusion and welcomed additional contributions; Ari selected sources and authored additions. Based on retrieved summaries and abstracts, not independent fieldwork or a comprehensive review. No governance change. |
+
 ## Review and appeals
 
 Use the correction and reconsideration process in [GOVERNANCE.md](GOVERNANCE.md). Add a dated outcome when safe to disclose. The planned governance review is February 28, 2027, or earlier for a significant contested decision or authority change.
